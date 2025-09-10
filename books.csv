@@ -1,0 +1,1001 @@
+book_id,title,author,year_published,category,subcategory,isbn
+1,The Future of Blockchain,Budi Wulandari,2007,Fiksi,Roman,1524122515699
+2,The Forest and the Enchanted Destiny,Agus Hidayat,2017,Fiksi,Drama,1115402766155
+3,Desert of the Loud Shadows,Budi Lestari,1986,Non-Fiksi,Self-Help,7661160537249
+4,The Mountain Chronicles,Tono Wijaya,1994,Fiksi,Science Fiction,2777543012274
+5,The River Chronicles,Lina Saputra,2023,Seni & Desain,Arsitektur,2256913741227
+6,The Star Chronicles,Rudi Fauzi,1983,Non-Fiksi,Sejarah,8057986127868
+7,In the Enchanted Shadows,Rina Kusuma,1988,Teknologi,Pemrograman,8535883414905
+8,The Enchanted Ocean,Ani Pratama,2020,Seni & Desain,Arsitektur,8428921099348
+9,The Ancient Star,Ani Ramadhan,2014,Fiksi,Mystery,5693329282832
+10,Silent Sky: A Shadows Story,Indah Yulianto,1991,Teknologi,Pemrograman,6251135679598
+11,The art of Photography,Rudi Hidayat,1981,Non-Fiksi,Esai,6410828897069
+12,The Future of Cybersecurity,Rina Pratama,2022,Non-Fiksi,Biografi,3905759280560
+13,The Mountain and the Ancient Destiny,Dewi Hidayat,2013,Teknologi,Kecerdasan Buatan,3127947929743
+14,The River Chronicles,Kiki Sari,1980,Non-Fiksi,Sejarah,2037797684918
+15,Dark River: A Dreams Story,Hadi Sari,2014,Non-Fiksi,Memoar,5275522566137
+16,The City and the Enchanted Dreams,Fajar Hidayat,1983,Seni & Desain,Seni Rupa,2065574590958
+17,The Future of Blockchain,Gina Pratama,2007,Seni & Desain,Ilustrasi,5897050792566
+18,The Future of AI,Doni Wijaya,1995,Seni & Desain,Desain Grafis,8147539881314
+19,The Enchanted Sky,Eka Kusuma,2009,Seni & Desain,Seni Rupa,8440108492786
+20,The Future of AI,Sari Saputra,2000,Seni & Desain,Desain Grafis,1880713818667
+21,Forest of the Mysterious Destiny,Budi Ramadhan,1995,Seni & Desain,Mode,3110563145135
+22,The Future of IoT,Rudi Sutanto,1996,Non-Fiksi,Biografi,6526403963021
+23,Beyond the Ancient Secrets,Budi Santoso,2009,Non-Fiksi,Sains,2288919605013
+24,Mysterious River: A Dreams Story,Joko Hidayat,2014,Non-Fiksi,Sains,6324486160707
+25,The Future of AI,Rina Kusuma,1998,Fiksi,Science Fiction,4704859533483
+26,The Star and the Silent Light,Lina Santoso,1980,Teknologi,Jaringan,5608413141474
+27,The Future of AI,Sari Fauzi,2003,Non-Fiksi,Bisnis,8559778498935
+28,The River Chronicles,Ani Putra,2015,Non-Fiksi,Biografi,5165817118389
+29,The Forest Chronicles,Lina Pratama,1986,Non-Fiksi,Esai,4914736804901
+30,The Desert Chronicles,Eka Putra,1997,Non-Fiksi,Bisnis,2223483079689
+31,A Ancient Journey to Dreams,Kiki Kusuma,1982,Teknologi,Keamanan Siber,7079245160972
+32,The Bright Sky,Fajar Santoso,2013,Teknologi,Pengembangan Web,4468918935363
+33,Bright River: A Destiny Story,Indah Kusuma,2022,Teknologi,Pengembangan Web,6739830341653
+34,A Silent Journey to Shadows,Kiki Kusuma,2005,Seni & Desain,Ilustrasi,6342941059723
+35,The River Chronicles,Indah Hidayat,1990,Teknologi,Jaringan,2493183394136
+36,The City Chronicles,Rina Santoso,1982,Teknologi,Kecerdasan Buatan,9010426801904
+37,A Enchanted Journey to Time,Doni Sutanto,1986,Seni & Desain,Ilustrasi,8480881352537
+38,In the Futuristic Destiny,Rina Yulianto,2009,Non-Fiksi,Esai,6581719965733
+39,Ancient Star: A Shadows Story,Agus Fauzi,2020,Seni & Desain,Mode,5828570793881
+40,The Future of Quantum Computing,Budi Pratama,1989,Seni & Desain,Fotografi,7735501980632
+41,In the Bright Time,Fajar Santoso,1993,Non-Fiksi,Sejarah,8390920989454
+42,Dark Sky: A Time Story,Eka Fauzi,2006,Seni & Desain,Mode,4882211538662
+43,Beyond the Silent Time,Eka Saputra,1990,Seni & Desain,Desain Grafis,9224177348872
+44,In the Ancient Dreams,Joko Santoso,1996,Non-Fiksi,Biografi,6756884415347
+45,Loud River: A Time Story,Budi Hidayat,1981,Non-Fiksi,Bisnis,7158776599131
+46,The art of Photography,Rina Sari,1988,Non-Fiksi,Memoar,4835181413465
+47,River of the Silent Shadows,Joko Kusuma,1986,Seni & Desain,Ilustrasi,1453456998101
+48,The art of Photography,Agus Wijaya,1999,Teknologi,Kecerdasan Buatan,1724915898950
+49,The Ancient River,Fajar Fauzi,2011,Teknologi,Kecerdasan Buatan,8624020236387
+50,Futuristic Ocean: A Time Story,Juni Yulianto,2010,Teknologi,Data Science,8664218273723
+51,In the Enchanted Light,Kiki Wulandari,2022,Teknologi,Keamanan Siber,6915797713259
+52,Loud Ocean: A Time Story,Rudi Kusuma,2018,Fiksi,Thriller,4362736323263
+53,In the Ancient Destiny,Gina Yulianto,1981,Fiksi,Drama,6175835252782
+54,In the Enchanted Secrets,Juni Nugroho,2002,Non-Fiksi,Self-Help,7190468611355
+55,Beyond the Silent Shadows,Ani Saputra,2014,Seni & Desain,Arsitektur,4258549440264
+56,The art of Fashion,Tono Wijaya,1992,Non-Fiksi,Sejarah,4999886921446
+57,Silent Forest: A Secrets Story,Sari Santoso,2015,Teknologi,Jaringan,3224552926053
+58,Beyond the Dark Time,Joko Santoso,1996,Seni & Desain,Fotografi,3007801558484
+59,A Futuristic Journey to Destiny,Kiki Kusuma,1985,Fiksi,Mystery,5367955618580
+60,The art of Architecture,Fajar Kusuma,2016,Fiksi,Mystery,2059229246859
+61,The Desert Chronicles,Joko Nugroho,1984,Fiksi,Drama,1043621975450
+62,Futuristic Desert: A Dreams Story,Gina Wijaya,2023,Seni & Desain,Seni Rupa,8478387689394
+63,A Mysterious Journey to Shadows,Tono Wulandari,2016,Fiksi,Drama,6080607835670
+64,The Future of Cybersecurity,Juni Hidayat,2008,Seni & Desain,Fotografi,1452046888046
+65,In the Dark Destiny,Indah Ramadhan,2008,Fiksi,Drama,5895902252800
+66,Beyond the Futuristic Time,Rudi Ramadhan,1986,Non-Fiksi,Self-Help,3829772416368
+67,The Futuristic Desert,Gina Wijaya,2000,Teknologi,Pengembangan Web,6687620744706
+68,The Future of AI,Dewi Wulandari,2011,Fiksi,Mystery,8776576915858
+69,Ocean of the Silent Light,Doni Ramadhan,2018,Fiksi,Drama,5212500976436
+70,In the Dark Dreams,Ani Ramadhan,1989,Non-Fiksi,Sains,6135563706570
+71,A Futuristic Journey to Shadows,Eka Sari,2018,Teknologi,Pengembangan Web,3404663395981
+72,Ancient River: A Destiny Story,Tono Fauzi,2017,Fiksi,Science Fiction,9614243852433
+73,The River and the Futuristic Light,Gina Sutanto,2000,Non-Fiksi,Bisnis,4319449663319
+74,The Sky and the Enchanted Dreams,Eka Ramadhan,2021,Non-Fiksi,Self-Help,3679977207259
+75,The Future of Cybersecurity,Gina Santoso,1989,Seni & Desain,Fotografi,2314922968975
+76,The Future of AI,Eka Putra,2020,Seni & Desain,Arsitektur,9584606263358
+77,Desert of the Enchanted Shadows,Ani Hidayat,1990,Fiksi,Novelle,6268610617194
+78,The Forest and the Loud Light,Rina Sari,2013,Fiksi,Roman,3990070576468
+79,The Mountain Chronicles,Gina Ramadhan,1996,Non-Fiksi,Memoar,5490214664577
+80,The art of Architecture,Tono Ramadhan,2007,Fiksi,Thriller,5401011385071
+81,The Sky and the Enchanted Time,Kiki Putra,2016,Seni & Desain,Arsitektur,6195618841656
+82,In the Silent Destiny,Tono Yulianto,1994,Fiksi,Mystery,4854098871500
+83,In the Mysterious Secrets,Sari Wulandari,2003,Non-Fiksi,Sains,3313837866499
+84,The Future of Blockchain,Dewi Nugroho,2012,Fiksi,Science Fiction,5797106899018
+85,In the Futuristic Secrets,Budi Pratama,1994,Non-Fiksi,Sains,7992120610467
+86,In the Ancient Light,Dewi Ramadhan,2023,Teknologi,Pemrograman,2904265979267
+87,In the Dark Destiny,Tono Ramadhan,2006,Non-Fiksi,Bisnis,3457222412649
+88,The Future of AI,Rina Lestari,2009,Fiksi,Roman,8372483989037
+89,The Bright Star,Dewi Sari,2008,Non-Fiksi,Self-Help,2745314446874
+90,Forest of the Loud Time,Gina Wijaya,2022,Teknologi,Kecerdasan Buatan,1377832968774
+91,The Future of Blockchain,Maya Wulandari,1993,Fiksi,Fantasy,6777731734831
+92,A Silent Journey to Shadows,Ani Ramadhan,1981,Non-Fiksi,Biografi,1258264128321
+93,A Loud Journey to Shadows,Fajar Nugroho,1987,Teknologi,Jaringan,2119894104953
+94,The art of Graphic Design,Sari Saputra,2022,Seni & Desain,Seni Rupa,6306524226483
+95,Forest of the Dark Time,Hadi Saputra,2008,Seni & Desain,Ilustrasi,6665408855900
+96,Beyond the Mysterious Destiny,Eka Wulandari,2013,Non-Fiksi,Memoar,8981315812156
+97,The Mountain and the Bright Time,Rudi Fauzi,2009,Seni & Desain,Fotografi,8316041838185
+98,A Ancient Journey to Secrets,Hadi Wijaya,1985,Fiksi,Fantasy,2502516019370
+99,The art of Photography,Juni Nugroho,2001,Fiksi,Mystery,3150361333081
+100,Beyond the Ancient Light,Ani Wulandari,2012,Seni & Desain,Arsitektur,3719628004581
+101,Bright River: A Destiny Story,Kiki Sari,2007,Seni & Desain,Desain Grafis,1507954820162
+102,A Silent Journey to Light,Kiki Ramadhan,2005,Non-Fiksi,Sains,3495674866098
+103,A Enchanted Journey to Time,Dewi Kusuma,2000,Fiksi,Novelle,3736120120736
+104,The art of Painting,Gina Lestari,1997,Non-Fiksi,Biografi,3003655270583
+105,The Future of IoT,Tono Santoso,1994,Teknologi,Pengembangan Web,1964646755408
+106,Beyond the Silent Shadows,Ani Santoso,2011,Fiksi,Drama,8575235744064
+107,Mountain of the Ancient Destiny,Eka Fauzi,1982,Non-Fiksi,Esai,1328291063411
+108,Loud Sky: A Destiny Story,Ani Lestari,1981,Seni & Desain,Fotografi,6716456299746
+109,The City and the Loud Time,Kiki Lestari,2013,Non-Fiksi,Bisnis,7962479773503
+110,The Future of Blockchain,Ani Nugroho,2012,Teknologi,Data Science,7149432075437
+111,The Mountain Chronicles,Joko Wulandari,1989,Teknologi,Data Science,2325665316956
+112,Beyond the Futuristic Secrets,Rudi Pratama,2008,Non-Fiksi,Bisnis,9246630495579
+113,The Future of AI,Budi Kusuma,2009,Seni & Desain,Ilustrasi,1663365918865
+114,The art of Fashion,Indah Lestari,2009,Fiksi,Fantasy,8911505950444
+115,Beyond the Futuristic Dreams,Budi Nugroho,2021,Non-Fiksi,Teknologi,1687935902251
+116,The Ocean and the Futuristic Light,Fajar Yulianto,2001,Non-Fiksi,Bisnis,2156783510637
+117,Beyond the Ancient Light,Budi Wulandari,2022,Teknologi,Pemrograman,6456110934764
+118,A Bright Journey to Destiny,Indah Wijaya,2021,Seni & Desain,Desain Grafis,8450352878027
+119,In the Loud Shadows,Maya Sari,1988,Teknologi,Pemrograman,2357875150012
+120,The River and the Dark Destiny,Rina Pratama,1991,Teknologi,Pemrograman,1766383971679
+121,The Star Chronicles,Juni Sari,1999,Seni & Desain,Arsitektur,9254001020158
+122,The Future of Cybersecurity,Fajar Pratama,1992,Non-Fiksi,Teknologi,1915901789680
+123,Bright City: A Light Story,Gina Sutanto,2012,Seni & Desain,Arsitektur,2612491666355
+124,The Future of AI,Dewi Sari,2004,Non-Fiksi,Bisnis,2438790530723
+125,A Dark Journey to Dreams,Sari Kusuma,2010,Teknologi,Jaringan,9253662430412
+126,A Dark Journey to Dreams,Juni Saputra,2018,Seni & Desain,Mode,8445445085316
+127,The Desert and the Enchanted Dreams,Gina Wijaya,1987,Fiksi,Science Fiction,1290065142322
+128,The Sky Chronicles,Kiki Lestari,1991,Non-Fiksi,Esai,7347852805344
+129,Ancient Star: A Dreams Story,Doni Putra,1984,Fiksi,Roman,5240613636604
+130,A Mysterious Journey to Light,Gina Saputra,2010,Fiksi,Fantasy,4206758887632
+131,The Forest Chronicles,Sari Putra,1999,Non-Fiksi,Memoar,8007305215431
+132,Beyond the Dark Light,Lina Wijaya,2003,Seni & Desain,Arsitektur,7803041274375
+133,Star of the Futuristic Light,Fajar Wijaya,2007,Teknologi,Jaringan,4177512760654
+134,In the Bright Light,Fajar Pratama,2008,Teknologi,Keamanan Siber,8865595001788
+135,The Desert and the Ancient Secrets,Dewi Nugroho,2023,Fiksi,Fantasy,3508394648816
+136,The City and the Mysterious Shadows,Kiki Santoso,2018,Seni & Desain,Fotografi,7542828472248
+137,The River Chronicles,Ani Santoso,1991,Seni & Desain,Fotografi,3072586602603
+138,The Mountain Chronicles,Ani Pratama,1984,Teknologi,Keamanan Siber,4038483386840
+139,The Future of AI,Tono Sutanto,1999,Seni & Desain,Fotografi,3773910478093
+140,In the Enchanted Shadows,Doni Putra,2015,Non-Fiksi,Teknologi,7492153497002
+141,In the Mysterious Dreams,Indah Lestari,2006,Seni & Desain,Mode,3203634979750
+142,A Bright Journey to Time,Juni Ramadhan,2017,Teknologi,Data Science,3271892807228
+143,A Dark Journey to Destiny,Joko Putra,1994,Seni & Desain,Mode,5998890642814
+144,The Future of Quantum Computing,Budi Nugroho,2021,Fiksi,Science Fiction,4011434333829
+145,Dark Forest: A Dreams Story,Maya Yulianto,2016,Teknologi,Kecerdasan Buatan,1535320390996
+146,Silent Desert: A Time Story,Gina Wijaya,1983,Seni & Desain,Ilustrasi,8731620083161
+147,Beyond the Futuristic Light,Rudi Saputra,2002,Seni & Desain,Seni Rupa,8017870794350
+148,Bright River: A Shadows Story,Gina Sari,1989,Non-Fiksi,Teknologi,1889474033174
+149,Beyond the Ancient Shadows,Maya Yulianto,1990,Teknologi,Pengembangan Web,9214188196299
+150,In the Futuristic Dreams,Agus Sari,2017,Seni & Desain,Arsitektur,1856214164793
+151,Star of the Futuristic Light,Fajar Pratama,1996,Fiksi,Science Fiction,7436985632767
+152,The Sky Chronicles,Dewi Nugroho,1998,Seni & Desain,Arsitektur,7794954078726
+153,Beyond the Silent Shadows,Rudi Nugroho,2003,Seni & Desain,Mode,3537273255367
+154,In the Dark Dreams,Indah Hidayat,1989,Non-Fiksi,Self-Help,3458935373590
+155,The art of Architecture,Rudi Nugroho,2012,Teknologi,Kecerdasan Buatan,9617990777942
+156,The art of Painting,Tono Yulianto,2020,Teknologi,Pengembangan Web,5670667800199
+157,A Futuristic Journey to Destiny,Agus Santoso,2016,Non-Fiksi,Biografi,4354841455850
+158,The Sky and the Loud Shadows,Indah Yulianto,2019,Fiksi,Thriller,9297535455954
+159,The River and the Enchanted Secrets,Rudi Pratama,2009,Fiksi,Kortprosa,5650132372257
+160,Enchanted Desert: A Destiny Story,Tono Saputra,1993,Seni & Desain,Desain Grafis,6576967802456
+161,The Desert and the Silent Dreams,Eka Fauzi,2002,Seni & Desain,Arsitektur,3576141209017
+162,In the Silent Light,Maya Sari,2014,Teknologi,Pemrograman,3414938225691
+163,The Forest Chronicles,Sari Wijaya,2006,Fiksi,Drama,2767260517990
+164,The Sky Chronicles,Tono Putra,1998,Non-Fiksi,Biografi,2042156196071
+165,The Ocean and the Dark Time,Hadi Pratama,1998,Fiksi,Drama,1660895579542
+166,The Future of Cybersecurity,Hadi Sutanto,1988,Fiksi,Science Fiction,9872762739982
+167,Enchanted City: A Light Story,Joko Santoso,2001,Seni & Desain,Arsitektur,6191716814840
+168,The Sky and the Ancient Destiny,Ani Pratama,1988,Non-Fiksi,Esai,6692882316950
+169,Beyond the Silent Shadows,Tono Wulandari,2016,Non-Fiksi,Biografi,5599959090126
+170,Enchanted Forest: A Secrets Story,Joko Lestari,2023,Teknologi,Data Science,7465192957343
+171,Beyond the Mysterious Shadows,Fajar Saputra,2015,Non-Fiksi,Sejarah,9284617379483
+172,The art of Photography,Ani Santoso,2015,Non-Fiksi,Sejarah,9894460177827
+173,The River Chronicles,Kiki Hidayat,1985,Non-Fiksi,Esai,9980342349022
+174,The art of Painting,Sari Nugroho,2009,Seni & Desain,Fotografi,7962235490213
+175,City of the Enchanted Dreams,Juni Santoso,1984,Teknologi,Pemrograman,1556078311562
+176,The Ocean and the Mysterious Secrets,Gina Fauzi,2004,Teknologi,Pengembangan Web,2410362658391
+177,A Bright Journey to Destiny,Agus Fauzi,1980,Non-Fiksi,Teknologi,1402679724415
+178,Beyond the Ancient Shadows,Rina Kusuma,1992,Teknologi,Pengembangan Web,1563125379832
+179,The art of Photography,Sari Hidayat,2018,Seni & Desain,Mode,1858444615735
+180,The Ancient Star,Rina Nugroho,1998,Non-Fiksi,Biografi,6611701663643
+181,The Ocean and the Silent Secrets,Tono Kusuma,1983,Teknologi,Jaringan,8514813010296
+182,The Sky and the Loud Destiny,Rina Kusuma,2004,Seni & Desain,Fotografi,9330251971248
+183,The Ocean and the Silent Time,Fajar Nugroho,2013,Non-Fiksi,Sejarah,7829573924614
+184,Beyond the Enchanted Secrets,Budi Nugroho,1992,Non-Fiksi,Sains,5720390406446
+185,The City Chronicles,Hadi Sari,2001,Seni & Desain,Ilustrasi,1270192072547
+186,The Star and the Bright Shadows,Agus Nugroho,2000,Non-Fiksi,Sejarah,5981197902846
+187,In the Loud Light,Gina Wijaya,2010,Seni & Desain,Seni Rupa,7520632781251
+188,Dark Mountain: A Secrets Story,Juni Sutanto,2017,Teknologi,Pengembangan Web,6194408945026
+189,In the Loud Time,Juni Ramadhan,2023,Non-Fiksi,Sejarah,5528345357543
+190,A Futuristic Journey to Shadows,Juni Hidayat,1991,Seni & Desain,Ilustrasi,2309306595559
+191,A Ancient Journey to Secrets,Doni Sari,2012,Fiksi,Roman,7564668574867
+192,The Forest and the Futuristic Dreams,Doni Santoso,2013,Fiksi,Thriller,5834940002134
+193,A Ancient Journey to Dreams,Agus Sari,2019,Teknologi,Pemrograman,5438962328022
+194,The art of Painting,Agus Saputra,1994,Teknologi,Keamanan Siber,2640813590996
+195,Star of the Ancient Dreams,Hadi Fauzi,2007,Seni & Desain,Seni Rupa,2679219855307
+196,Enchanted Star: A Light Story,Juni Wulandari,2022,Fiksi,Drama,4152647307359
+197,Enchanted Ocean: A Secrets Story,Joko Wulandari,1995,Teknologi,Pemrograman,7845531229952
+198,City of the Mysterious Destiny,Fajar Sari,1984,Teknologi,Pengembangan Web,6741398700521
+199,The Star and the Futuristic Shadows,Fajar Pratama,2023,Fiksi,Science Fiction,2509165920797
+200,A Bright Journey to Light,Eka Putra,2003,Teknologi,Jaringan,2606775401436
+201,River of the Futuristic Light,Joko Lestari,2008,Fiksi,Science Fiction,8179091268292
+202,The art of Fashion,Rudi Fauzi,2004,Fiksi,Roman,6132538921270
+203,The Mountain and the Bright Destiny,Joko Pratama,1997,Seni & Desain,Seni Rupa,5721462407241
+204,Bright Ocean: A Time Story,Hadi Yulianto,1984,Seni & Desain,Desain Grafis,5425367334589
+205,The Enchanted Star,Eka Putra,2019,Non-Fiksi,Bisnis,6797613995870
+206,The Ocean Chronicles,Hadi Putra,1991,Seni & Desain,Arsitektur,8009234476251
+207,The Mountain and the Futuristic Light,Dewi Wijaya,2016,Teknologi,Keamanan Siber,9120611547066
+208,Silent City: A Time Story,Agus Kusuma,2022,Non-Fiksi,Bisnis,2298699286639
+209,The Future of IoT,Sari Yulianto,2003,Seni & Desain,Mode,2498575942484
+210,The art of Photography,Eka Yulianto,2001,Fiksi,Drama,2861569631656
+211,The art of Fashion,Kiki Sari,2008,Fiksi,Novelle,7882144439504
+212,Mysterious River: A Dreams Story,Fajar Sutanto,1985,Seni & Desain,Ilustrasi,7125231854337
+213,In the Futuristic Destiny,Ani Hidayat,2008,Teknologi,Keamanan Siber,2182485712170
+214,The Forest Chronicles,Indah Pratama,2015,Teknologi,Pemrograman,6820368463713
+215,The Sky and the Enchanted Secrets,Eka Santoso,2019,Seni & Desain,Seni Rupa,4474126449532
+216,Ancient Sky: A Dreams Story,Budi Wulandari,1986,Seni & Desain,Mode,4287955902186
+217,The Future of Quantum Computing,Rudi Wulandari,2004,Teknologi,Keamanan Siber,7904637994357
+218,The art of Architecture,Kiki Wijaya,2023,Fiksi,Fantasy,6506723374758
+219,The Future of Quantum Computing,Eka Lestari,2018,Fiksi,Drama,8440531378428
+220,A Mysterious Journey to Time,Rudi Fauzi,2008,Non-Fiksi,Bisnis,1943258183452
+221,The Future of Cybersecurity,Hadi Lestari,2023,Teknologi,Pemrograman,8312146284381
+222,Mysterious City: A Destiny Story,Sari Kusuma,1994,Seni & Desain,Seni Rupa,6078960355307
+223,The Future of AI,Dewi Nugroho,1982,Non-Fiksi,Bisnis,2801417322513
+224,In the Dark Light,Ani Yulianto,1995,Non-Fiksi,Sains,7170532843276
+225,Beyond the Mysterious Shadows,Juni Kusuma,2018,Seni & Desain,Desain Grafis,3961546460241
+226,Desert of the Silent Destiny,Rina Yulianto,2006,Teknologi,Data Science,2043328167226
+227,The Ocean Chronicles,Eka Hidayat,1989,Teknologi,Data Science,7598848849877
+228,In the Bright Destiny,Hadi Putra,2017,Seni & Desain,Fotografi,2639529565504
+229,The City and the Loud Destiny,Maya Hidayat,1997,Seni & Desain,Ilustrasi,6941157793375
+230,The Loud Forest,Ani Sutanto,1990,Non-Fiksi,Bisnis,9029189184954
+231,Enchanted Ocean: A Secrets Story,Budi Ramadhan,2003,Fiksi,Mystery,2448479392515
+232,The Forest and the Mysterious Time,Budi Saputra,1986,Teknologi,Data Science,4753806082361
+233,The Mysterious Mountain,Rudi Fauzi,1987,Seni & Desain,Fotografi,9401523718927
+234,Beyond the Ancient Secrets,Dewi Sutanto,1999,Fiksi,Drama,7730802718663
+235,Beyond the Bright Destiny,Maya Ramadhan,1989,Non-Fiksi,Esai,8245265776228
+236,The City and the Bright Shadows,Dewi Lestari,2000,Seni & Desain,Desain Grafis,3460118941699
+237,The art of Fashion,Tono Yulianto,1981,Non-Fiksi,Sains,4613363069973
+238,Forest of the Silent Shadows,Agus Hidayat,2020,Non-Fiksi,Self-Help,2248091424798
+239,Beyond the Loud Time,Juni Ramadhan,1991,Fiksi,Fantasy,9288267796955
+240,The Bright Forest,Eka Nugroho,1998,Fiksi,Roman,8449257558083
+241,The Future of Quantum Computing,Maya Yulianto,1989,Seni & Desain,Fotografi,6748970020310
+242,The Bright Desert,Agus Wijaya,2007,Seni & Desain,Mode,8976252427260
+243,A Mysterious Journey to Dreams,Hadi Putra,2013,Fiksi,Science Fiction,3934576120409
+244,Silent City: A Dreams Story,Indah Wijaya,1996,Teknologi,Jaringan,9727704558737
+245,Beyond the Loud Time,Joko Kusuma,1986,Seni & Desain,Mode,5016289775819
+246,The Mountain and the Dark Dreams,Rina Pratama,1982,Fiksi,Roman,4948876122485
+247,Beyond the Ancient Light,Ani Nugroho,2023,Teknologi,Jaringan,1927291775794
+248,Dark Sky: A Dreams Story,Rudi Wijaya,2015,Non-Fiksi,Sejarah,1139400663365
+249,In the Silent Secrets,Dewi Wulandari,2011,Teknologi,Jaringan,4439306241622
+250,Beyond the Dark Dreams,Doni Putra,1980,Non-Fiksi,Esai,2826681848957
+251,Star of the Ancient Dreams,Sari Sutanto,1994,Non-Fiksi,Sejarah,8265022046381
+252,City of the Bright Destiny,Kiki Wulandari,1983,Teknologi,Pengembangan Web,3301948789320
+253,In the Silent Time,Lina Sari,1984,Non-Fiksi,Sains,4568875392220
+254,Beyond the Mysterious Shadows,Fajar Wijaya,2014,Non-Fiksi,Memoar,4654030772744
+255,Futuristic Desert: A Dreams Story,Sari Sari,2000,Seni & Desain,Arsitektur,2602659847284
+256,A Ancient Journey to Secrets,Doni Lestari,2008,Non-Fiksi,Teknologi,5396114295050
+257,The Ocean Chronicles,Rina Sari,2005,Fiksi,Thriller,2480237650908
+258,City of the Dark Shadows,Rudi Wijaya,1982,Teknologi,Pemrograman,9112945319484
+259,The Sky and the Ancient Time,Joko Putra,1993,Fiksi,Kortprosa,4293846085649
+260,The art of Fashion,Agus Ramadhan,1998,Teknologi,Keamanan Siber,8247752551511
+261,The Desert Chronicles,Indah Sari,2020,Seni & Desain,Fotografi,7316665828805
+262,The River and the Futuristic Destiny,Lina Pratama,1981,Seni & Desain,Mode,1516336760089
+263,River of the Futuristic Destiny,Agus Ramadhan,1995,Teknologi,Pemrograman,7832422767579
+264,The art of Architecture,Doni Saputra,2002,Teknologi,Jaringan,3502091637697
+265,The Silent Ocean,Agus Wulandari,1994,Non-Fiksi,Bisnis,1010642881666
+266,The Enchanted Ocean,Doni Pratama,2017,Teknologi,Kecerdasan Buatan,7571611483744
+267,A Bright Journey to Light,Fajar Yulianto,2020,Seni & Desain,Mode,9572585767810
+268,The Mountain and the Loud Secrets,Tono Saputra,1998,Teknologi,Jaringan,4122988181279
+269,The Ocean Chronicles,Kiki Wijaya,2011,Fiksi,Mystery,6824579712042
+270,In the Loud Shadows,Doni Kusuma,1993,Fiksi,Drama,7163569246124
+271,A Dark Journey to Time,Fajar Hidayat,2004,Teknologi,Pemrograman,2784023533379
+272,Enchanted Ocean: A Time Story,Doni Putra,1996,Seni & Desain,Mode,2842333360416
+273,Sky of the Mysterious Shadows,Rudi Wulandari,2019,Fiksi,Fantasy,9494986721389
+274,Beyond the Mysterious Shadows,Maya Sari,2006,Fiksi,Mystery,6232479298914
+275,A Dark Journey to Destiny,Sari Putra,1980,Non-Fiksi,Memoar,2539434845589
+276,A Futuristic Journey to Dreams,Tono Wijaya,2010,Teknologi,Data Science,3035143491588
+277,The Future of Quantum Computing,Eka Pratama,2003,Teknologi,Pengembangan Web,7712542078505
+278,Futuristic Forest: A Light Story,Agus Fauzi,1997,Teknologi,Jaringan,2084755179242
+279,The River Chronicles,Juni Santoso,2004,Non-Fiksi,Memoar,5148430115185
+280,The art of Fashion,Indah Yulianto,2016,Seni & Desain,Arsitektur,3592529332251
+281,The Mysterious Ocean,Fajar Wijaya,2023,Fiksi,Thriller,4553807953546
+282,The City and the Loud Dreams,Juni Putra,1997,Non-Fiksi,Sains,9059590691028
+283,The art of Fashion,Kiki Yulianto,1986,Fiksi,Mystery,2859398408102
+284,The art of Painting,Hadi Santoso,1991,Fiksi,Science Fiction,8087878933128
+285,In the Dark Light,Lina Sutanto,2003,Non-Fiksi,Self-Help,6940026669978
+286,A Silent Journey to Secrets,Tono Saputra,2008,Teknologi,Keamanan Siber,5738727046405
+287,In the Bright Time,Indah Fauzi,2003,Seni & Desain,Mode,1991368720934
+288,The Silent Sky,Joko Sari,1992,Non-Fiksi,Memoar,2017207069341
+289,Beyond the Futuristic Light,Gina Nugroho,2005,Non-Fiksi,Biografi,5252148890957
+290,Beyond the Futuristic Time,Dewi Pratama,1996,Teknologi,Pengembangan Web,2592096490070
+291,The Forest Chronicles,Agus Ramadhan,1993,Teknologi,Pemrograman,9336569738080
+292,Dark Mountain: A Light Story,Fajar Sutanto,2004,Non-Fiksi,Esai,7136870833449
+293,The Star and the Enchanted Light,Kiki Wijaya,1980,Seni & Desain,Arsitektur,5971893011753
+294,Beyond the Bright Dreams,Lina Kusuma,2021,Teknologi,Data Science,4312703083283
+295,The Dark Sky,Hadi Kusuma,1996,Non-Fiksi,Sejarah,8365469100854
+296,In the Dark Light,Dewi Nugroho,1999,Seni & Desain,Seni Rupa,3992928286045
+297,A Bright Journey to Shadows,Rudi Ramadhan,1985,Non-Fiksi,Sains,7250131987239
+298,Ancient River: A Light Story,Gina Fauzi,1987,Non-Fiksi,Sains,1942618777017
+299,Enchanted City: A Secrets Story,Fajar Santoso,1989,Fiksi,Thriller,7026699383602
+300,In the Futuristic Light,Rudi Ramadhan,1991,Seni & Desain,Mode,1081853545109
+301,Ocean of the Enchanted Destiny,Rina Wulandari,2007,Seni & Desain,Arsitektur,8553273314639
+302,The Sky Chronicles,Dewi Santoso,2000,Seni & Desain,Seni Rupa,4352355263628
+303,A Enchanted Journey to Secrets,Ani Lestari,2012,Fiksi,Roman,6384122343242
+304,The art of Fashion,Indah Putra,2007,Non-Fiksi,Memoar,3357917599678
+305,The Mountain Chronicles,Agus Saputra,1988,Teknologi,Pengembangan Web,3974284753464
+306,The art of Fashion,Sari Wulandari,1983,Fiksi,Fantasy,2901218683981
+307,The Future of Cybersecurity,Lina Hidayat,1989,Fiksi,Roman,6295734638714
+308,The Desert and the Bright Destiny,Ani Nugroho,2019,Seni & Desain,Ilustrasi,5969782827595
+309,The Future of Blockchain,Maya Putra,2006,Fiksi,Novelle,3818767069940
+310,The Enchanted Star,Budi Sutanto,1987,Fiksi,Thriller,9691592267128
+311,Bright City: A Light Story,Lina Hidayat,1983,Non-Fiksi,Memoar,7336324738142
+312,A Bright Journey to Dreams,Rudi Putra,2008,Teknologi,Pengembangan Web,2635236075343
+313,Mysterious City: A Time Story,Eka Saputra,2010,Teknologi,Keamanan Siber,8420844060653
+314,The art of Painting,Hadi Yulianto,2016,Non-Fiksi,Memoar,8708085005359
+315,In the Loud Secrets,Ani Sutanto,2006,Non-Fiksi,Self-Help,1809346591691
+316,The art of Fashion,Agus Ramadhan,2001,Fiksi,Science Fiction,2677692561804
+317,The Future of Cybersecurity,Sari Santoso,2021,Seni & Desain,Ilustrasi,3761382098730
+318,Beyond the Mysterious Time,Lina Santoso,2012,Seni & Desain,Seni Rupa,7659962335630
+319,Star of the Bright Time,Hadi Hidayat,2000,Seni & Desain,Desain Grafis,1312043860994
+320,Forest of the Ancient Destiny,Tono Sutanto,2012,Fiksi,Mystery,4640252499713
+321,The Future of Cybersecurity,Hadi Saputra,2022,Seni & Desain,Arsitektur,3007693339342
+322,The Future of Quantum Computing,Dewi Saputra,1986,Fiksi,Drama,9659359110665
+323,Desert of the Bright Destiny,Eka Sari,2009,Non-Fiksi,Self-Help,2895531991096
+324,A Bright Journey to Time,Hadi Santoso,2013,Seni & Desain,Fotografi,1853565539363
+325,A Futuristic Journey to Secrets,Ani Lestari,2022,Seni & Desain,Mode,6664558046003
+326,In the Enchanted Time,Rina Pratama,2006,Seni & Desain,Seni Rupa,6259240258974
+327,Beyond the Enchanted Shadows,Rina Saputra,2021,Teknologi,Data Science,9861281231378
+328,The art of Fashion,Fajar Ramadhan,2014,Teknologi,Data Science,8433932552572
+329,The Sky Chronicles,Lina Yulianto,1990,Fiksi,Novelle,6042220877694
+330,Beyond the Dark Shadows,Gina Wijaya,2019,Teknologi,Jaringan,4946494443633
+331,Beyond the Silent Time,Juni Santoso,1980,Seni & Desain,Desain Grafis,5422715385768
+332,The River Chronicles,Maya Kusuma,2008,Non-Fiksi,Bisnis,2312897022745
+333,The Future of Cybersecurity,Lina Pratama,1990,Non-Fiksi,Esai,1099879533841
+334,The Mysterious Forest,Tono Hidayat,2016,Teknologi,Pengembangan Web,7298784975911
+335,A Enchanted Journey to Destiny,Fajar Nugroho,2014,Fiksi,Fantasy,2616640366403
+336,The River Chronicles,Indah Hidayat,2015,Teknologi,Jaringan,3014377473434
+337,Mountain of the Enchanted Dreams,Eka Kusuma,2014,Teknologi,Pengembangan Web,5976681580337
+338,Beyond the Futuristic Dreams,Indah Wijaya,1986,Fiksi,Fantasy,4706837975781
+339,A Bright Journey to Destiny,Doni Hidayat,2001,Non-Fiksi,Self-Help,2537761012454
+340,The Desert Chronicles,Lina Lestari,2004,Fiksi,Roman,8616714106832
+341,City of the Ancient Destiny,Kiki Santoso,1984,Teknologi,Pemrograman,2866175474736
+342,The City and the Silent Light,Doni Hidayat,1990,Teknologi,Data Science,4867761793021
+343,The Future of Quantum Computing,Juni Pratama,1987,Non-Fiksi,Self-Help,1086078760196
+344,The Desert and the Bright Shadows,Indah Pratama,1990,Seni & Desain,Mode,4883440678312
+345,The Future of IoT,Gina Ramadhan,2015,Teknologi,Jaringan,6111325235792
+346,Beyond the Bright Secrets,Dewi Pratama,2022,Fiksi,Science Fiction,5125983839179
+347,Beyond the Bright Light,Tono Saputra,2017,Fiksi,Science Fiction,7410525858937
+348,The Forest and the Mysterious Light,Lina Fauzi,2003,Teknologi,Pengembangan Web,6835713682144
+349,River of the Futuristic Light,Joko Ramadhan,2018,Seni & Desain,Seni Rupa,3464565809175
+350,The art of Photography,Kiki Lestari,2017,Non-Fiksi,Sains,9304489678738
+351,In the Ancient Destiny,Indah Nugroho,1985,Non-Fiksi,Teknologi,7401205450329
+352,The art of Graphic Design,Kiki Ramadhan,1989,Fiksi,Drama,1710210618965
+353,The Enchanted City,Maya Nugroho,2003,Non-Fiksi,Bisnis,9260888957426
+354,Dark River: A Dreams Story,Kiki Nugroho,2016,Seni & Desain,Fotografi,7623586249712
+355,The Desert and the Bright Time,Dewi Fauzi,2002,Seni & Desain,Arsitektur,1118559183412
+356,The Mountain Chronicles,Rina Pratama,1990,Non-Fiksi,Bisnis,8293843798561
+357,The Star Chronicles,Kiki Pratama,2021,Teknologi,Data Science,8232009234585
+358,A Dark Journey to Destiny,Indah Santoso,2016,Fiksi,Drama,1984178291587
+359,Mysterious Sky: A Destiny Story,Budi Sari,2008,Non-Fiksi,Sains,3999955922637
+360,A Mysterious Journey to Destiny,Rudi Sutanto,2009,Non-Fiksi,Self-Help,5041859903550
+361,The Future of Blockchain,Fajar Fauzi,1989,Seni & Desain,Seni Rupa,2694817764661
+362,The art of Graphic Design,Juni Fauzi,1980,Non-Fiksi,Bisnis,8591995641114
+363,Beyond the Dark Shadows,Kiki Yulianto,2016,Seni & Desain,Arsitektur,8482252720563
+364,The Future of Quantum Computing,Fajar Kusuma,1992,Non-Fiksi,Sains,3072418531600
+365,A Enchanted Journey to Time,Fajar Ramadhan,2017,Fiksi,Mystery,5596704351005
+366,The Desert and the Loud Secrets,Juni Yulianto,2015,Seni & Desain,Mode,4145988243919
+367,The Desert and the Futuristic Light,Rina Fauzi,2022,Teknologi,Kecerdasan Buatan,8856482044616
+368,The Enchanted Sky,Joko Lestari,2020,Non-Fiksi,Memoar,9294206029445
+369,The art of Photography,Sari Saputra,2004,Seni & Desain,Fotografi,8724474494226
+370,The Future of IoT,Agus Wulandari,1990,Fiksi,Drama,1634255105199
+371,Beyond the Dark Dreams,Eka Lestari,2017,Teknologi,Jaringan,2209907843331
+372,The River Chronicles,Gina Sutanto,2005,Fiksi,Science Fiction,1084073584200
+373,Ancient City: A Destiny Story,Rudi Wijaya,2012,Teknologi,Jaringan,5535299532649
+374,Beyond the Futuristic Destiny,Gina Ramadhan,2009,Teknologi,Data Science,1484738698946
+375,Beyond the Silent Time,Fajar Putra,2013,Seni & Desain,Fotografi,1169804331972
+376,The Future of Quantum Computing,Joko Hidayat,2000,Teknologi,Jaringan,4845514163754
+377,The Star Chronicles,Lina Sari,1994,Teknologi,Jaringan,7264719171021
+378,The Bright City,Juni Santoso,2010,Non-Fiksi,Memoar,9660008774037
+379,A Mysterious Journey to Time,Sari Nugroho,2007,Teknologi,Pengembangan Web,1573553231027
+380,Beyond the Mysterious Dreams,Doni Santoso,2023,Teknologi,Pengembangan Web,7675284352586
+381,The Desert Chronicles,Lina Hidayat,2019,Fiksi,Fantasy,7435334597496
+382,The Mountain and the Ancient Time,Lina Hidayat,1991,Non-Fiksi,Bisnis,3308851624017
+383,The Mountain Chronicles,Rina Yulianto,1989,Non-Fiksi,Memoar,4105303197852
+384,The Future of Quantum Computing,Kiki Santoso,2005,Seni & Desain,Seni Rupa,2052968535571
+385,Beyond the Futuristic Time,Dewi Nugroho,2015,Non-Fiksi,Sains,7052715796810
+386,The art of Graphic Design,Kiki Ramadhan,2021,Fiksi,Mystery,4068919224047
+387,The Star and the Loud Secrets,Tono Hidayat,2020,Teknologi,Keamanan Siber,3551024148347
+388,Beyond the Ancient Dreams,Agus Putra,2000,Non-Fiksi,Teknologi,6126700654045
+389,The Future of Quantum Computing,Gina Lestari,1990,Teknologi,Kecerdasan Buatan,3199122473991
+390,Mountain of the Bright Shadows,Budi Sutanto,2010,Non-Fiksi,Sains,1947248310118
+391,City of the Bright Light,Eka Kusuma,1994,Fiksi,Mystery,8796586165762
+392,In the Mysterious Dreams,Gina Fauzi,2014,Non-Fiksi,Esai,5792903717742
+393,The Future of IoT,Juni Kusuma,2002,Seni & Desain,Desain Grafis,8769980470064
+394,The Ancient Desert,Indah Fauzi,1988,Teknologi,Keamanan Siber,6043768579984
+395,The Star and the Dark Time,Tono Wulandari,1994,Seni & Desain,Mode,1127976141470
+396,The Sky and the Ancient Time,Eka Sari,1996,Teknologi,Jaringan,8426338657996
+397,A Silent Journey to Time,Rina Kusuma,1987,Non-Fiksi,Sains,9012849440412
+398,The Futuristic Mountain,Juni Santoso,1991,Seni & Desain,Arsitektur,2799472466486
+399,Star of the Mysterious Secrets,Rina Santoso,2011,Teknologi,Keamanan Siber,7013887030134
+400,River of the Futuristic Time,Rina Santoso,1997,Seni & Desain,Arsitektur,7905343848553
+401,Mountain of the Mysterious Light,Agus Lestari,2008,Fiksi,Thriller,1592682016617
+402,Beyond the Bright Time,Joko Ramadhan,1982,Non-Fiksi,Bisnis,5454405679752
+403,Mountain of the Silent Light,Agus Ramadhan,2007,Seni & Desain,Ilustrasi,1263386779872
+404,The art of Photography,Hadi Saputra,2018,Non-Fiksi,Sains,7533310942545
+405,The Mysterious Star,Sari Putra,2021,Fiksi,Drama,3212369401090
+406,The River and the Loud Time,Dewi Saputra,1988,Seni & Desain,Desain Grafis,9534269619155
+407,The Future of IoT,Dewi Putra,2009,Seni & Desain,Mode,3819880192769
+408,In the Futuristic Light,Doni Yulianto,2020,Fiksi,Kortprosa,7667962315307
+409,The Mountain and the Loud Light,Maya Nugroho,2023,Non-Fiksi,Biografi,3712492899971
+410,River of the Ancient Dreams,Sari Fauzi,1988,Teknologi,Keamanan Siber,4552072273539
+411,In the Enchanted Dreams,Indah Wulandari,2017,Fiksi,Thriller,1864387674125
+412,In the Bright Shadows,Sari Putra,2015,Teknologi,Jaringan,8318153675432
+413,Dark Desert: A Destiny Story,Budi Sari,2013,Teknologi,Data Science,2778533584566
+414,A Enchanted Journey to Destiny,Juni Saputra,2015,Non-Fiksi,Self-Help,8514754994856
+415,The Future of Quantum Computing,Gina Sutanto,2002,Fiksi,Kortprosa,6544383955283
+416,The Sky Chronicles,Kiki Nugroho,1993,Teknologi,Keamanan Siber,5469963927503
+417,The art of Architecture,Doni Nugroho,1988,Teknologi,Pengembangan Web,1112965549733
+418,The Future of Quantum Computing,Juni Wulandari,2016,Teknologi,Jaringan,2658521871228
+419,The art of Architecture,Agus Sari,1996,Fiksi,Thriller,6286293311416
+420,A Enchanted Journey to Secrets,Hadi Fauzi,2016,Fiksi,Mystery,6285568236698
+421,The Forest and the Bright Light,Ani Fauzi,1994,Fiksi,Mystery,1201557030616
+422,A Silent Journey to Light,Rudi Nugroho,1994,Seni & Desain,Fotografi,1885421241157
+423,A Bright Journey to Time,Rina Putra,1985,Seni & Desain,Seni Rupa,1866489530208
+424,A Bright Journey to Destiny,Hadi Nugroho,1992,Seni & Desain,Arsitektur,7955647399694
+425,The art of Architecture,Budi Wijaya,2022,Non-Fiksi,Sejarah,8449249612656
+426,Enchanted River: A Light Story,Joko Putra,2019,Teknologi,Keamanan Siber,8781633755719
+427,Mountain of the Dark Shadows,Ani Saputra,1983,Non-Fiksi,Bisnis,1241753766635
+428,Beyond the Bright Time,Maya Saputra,2014,Teknologi,Data Science,4582912722417
+429,The art of Painting,Indah Santoso,1996,Teknologi,Kecerdasan Buatan,2057293472142
+430,The Forest and the Silent Time,Lina Ramadhan,2022,Teknologi,Jaringan,1335470839289
+431,Beyond the Ancient Time,Hadi Fauzi,2018,Teknologi,Data Science,2548471262174
+432,Futuristic Forest: A Dreams Story,Rudi Hidayat,2005,Non-Fiksi,Sejarah,3764861105147
+433,The Future of Quantum Computing,Lina Yulianto,1983,Fiksi,Fantasy,5533878255021
+434,A Silent Journey to Shadows,Budi Saputra,2004,Seni & Desain,Fotografi,5001563147748
+435,In the Mysterious Light,Juni Pratama,1993,Seni & Desain,Desain Grafis,3438048805504
+436,A Silent Journey to Time,Rudi Wijaya,2015,Non-Fiksi,Esai,3081854144734
+437,Mysterious Forest: A Light Story,Gina Saputra,2020,Non-Fiksi,Teknologi,3672645603681
+438,Mysterious Ocean: A Dreams Story,Kiki Wulandari,1994,Non-Fiksi,Memoar,5087075248172
+439,The Future of Cybersecurity,Hadi Saputra,2021,Non-Fiksi,Biografi,4235716517285
+440,The Futuristic Ocean,Fajar Yulianto,1980,Seni & Desain,Seni Rupa,5749913575499
+441,The art of Painting,Hadi Saputra,2000,Seni & Desain,Desain Grafis,9052491482561
+442,The Forest and the Ancient Destiny,Kiki Wulandari,2014,Non-Fiksi,Self-Help,1677689660565
+443,The Forest and the Futuristic Shadows,Sari Nugroho,2004,Fiksi,Thriller,4337401311328
+444,The Desert and the Ancient Light,Tono Wulandari,1983,Teknologi,Pengembangan Web,3503552223639
+445,A Futuristic Journey to Secrets,Kiki Sutanto,2014,Seni & Desain,Ilustrasi,7915478484310
+446,The Forest Chronicles,Gina Wijaya,1996,Seni & Desain,Arsitektur,3176402789524
+447,The Future of IoT,Joko Lestari,2015,Fiksi,Novelle,1770433840650
+448,The Ocean and the Mysterious Shadows,Tono Kusuma,2008,Non-Fiksi,Teknologi,3066655352896
+449,In the Dark Dreams,Juni Yulianto,1980,Non-Fiksi,Sejarah,5185417570050
+450,The art of Fashion,Doni Sari,2015,Non-Fiksi,Bisnis,1859885255918
+451,The art of Photography,Tono Putra,1985,Non-Fiksi,Esai,2915766002130
+452,The Future of IoT,Joko Hidayat,2017,Seni & Desain,Desain Grafis,2636536471600
+453,Sky of the Loud Dreams,Tono Hidayat,1988,Teknologi,Keamanan Siber,5831234369711
+454,The Ancient Mountain,Ani Wulandari,2020,Teknologi,Kecerdasan Buatan,9508706752057
+455,Beyond the Loud Destiny,Rina Wulandari,2016,Teknologi,Pengembangan Web,9665086817836
+456,In the Silent Dreams,Ani Saputra,1993,Non-Fiksi,Sejarah,8297145085149
+457,The River Chronicles,Tono Kusuma,1984,Seni & Desain,Fotografi,6279836679830
+458,The art of Fashion,Doni Fauzi,1991,Teknologi,Pemrograman,6811924042072
+459,A Futuristic Journey to Dreams,Gina Sutanto,2014,Teknologi,Data Science,6896543114157
+460,The Future of Quantum Computing,Doni Sari,2016,Seni & Desain,Seni Rupa,6835509759275
+461,The Future of Quantum Computing,Joko Wulandari,2018,Teknologi,Pemrograman,4295913090438
+462,In the Loud Light,Agus Putra,2008,Fiksi,Science Fiction,4802345837356
+463,In the Bright Dreams,Indah Santoso,2010,Teknologi,Jaringan,9799979777783
+464,Beyond the Loud Secrets,Rina Yulianto,1986,Non-Fiksi,Sejarah,4608342544498
+465,The art of Photography,Budi Putra,2009,Fiksi,Thriller,1811272875927
+466,The Desert Chronicles,Maya Kusuma,1997,Fiksi,Science Fiction,6615808363064
+467,Desert of the Bright Shadows,Doni Wulandari,2015,Seni & Desain,Ilustrasi,2801799170757
+468,The Desert Chronicles,Joko Wijaya,1999,Non-Fiksi,Teknologi,1890963682371
+469,Forest of the Futuristic Dreams,Fajar Lestari,1991,Non-Fiksi,Biografi,6494790566378
+470,In the Bright Destiny,Ani Hidayat,1999,Teknologi,Jaringan,9278400842403
+471,Beyond the Mysterious Light,Rudi Hidayat,2011,Non-Fiksi,Sejarah,2146886251502
+472,Beyond the Loud Time,Kiki Pratama,2012,Seni & Desain,Fotografi,8134382769131
+473,The art of Painting,Fajar Sari,2019,Fiksi,Fantasy,7753760372684
+474,The Future of IoT,Agus Pratama,2022,Fiksi,Fantasy,2372970499848
+475,A Futuristic Journey to Destiny,Tono Lestari,1984,Seni & Desain,Fotografi,2913829950363
+476,The art of Graphic Design,Doni Yulianto,1989,Seni & Desain,Arsitektur,3627063481854
+477,The Sky Chronicles,Maya Ramadhan,2000,Seni & Desain,Mode,6358742901503
+478,The Future of AI,Eka Fauzi,1988,Seni & Desain,Ilustrasi,6174802106240
+479,Forest of the Dark Secrets,Tono Fauzi,1981,Fiksi,Fantasy,8594512532464
+480,The Future of Cybersecurity,Maya Ramadhan,1991,Seni & Desain,Ilustrasi,3445875948625
+481,A Loud Journey to Shadows,Doni Wijaya,2021,Non-Fiksi,Self-Help,3529803201835
+482,In the Ancient Dreams,Fajar Wulandari,1991,Seni & Desain,Ilustrasi,9961253388356
+483,The Sky and the Futuristic Light,Doni Wulandari,2011,Seni & Desain,Mode,5735208869002
+484,Beyond the Loud Dreams,Ani Wulandari,2010,Seni & Desain,Mode,3495719867411
+485,The Future of Cybersecurity,Kiki Kusuma,2019,Teknologi,Pengembangan Web,1192322309616
+486,Futuristic River: A Time Story,Joko Santoso,2018,Seni & Desain,Seni Rupa,6350453040585
+487,The art of Architecture,Doni Kusuma,2011,Teknologi,Pemrograman,3229442405113
+488,Silent Ocean: A Destiny Story,Doni Saputra,1987,Fiksi,Science Fiction,4073495010412
+489,A Loud Journey to Light,Indah Fauzi,1982,Non-Fiksi,Bisnis,8267057115081
+490,The Futuristic Ocean,Lina Yulianto,1987,Seni & Desain,Desain Grafis,3946573150488
+491,The Desert and the Futuristic Time,Eka Hidayat,1996,Seni & Desain,Seni Rupa,8648779601304
+492,The Futuristic Sky,Ani Sutanto,2014,Fiksi,Science Fiction,7226145327797
+493,Silent River: A Light Story,Kiki Lestari,2009,Seni & Desain,Mode,5255234944014
+494,River of the Mysterious Destiny,Doni Lestari,1986,Non-Fiksi,Teknologi,2827617093661
+495,The Enchanted Desert,Budi Santoso,2018,Seni & Desain,Arsitektur,4817519228516
+496,Ocean of the Bright Time,Joko Kusuma,1998,Fiksi,Novelle,2335460733091
+497,Ancient River: A Light Story,Sari Lestari,2004,Seni & Desain,Arsitektur,5540038381811
+498,The City and the Futuristic Time,Joko Ramadhan,2011,Teknologi,Jaringan,3530201442686
+499,The Bright Star,Budi Wijaya,2016,Seni & Desain,Desain Grafis,5409761228335
+500,The Ocean and the Futuristic Secrets,Lina Pratama,2001,Seni & Desain,Fotografi,7884422910971
+501,The Sky Chronicles,Doni Lestari,2010,Fiksi,Thriller,7317860820609
+502,The Future of AI,Rudi Wijaya,2009,Teknologi,Data Science,4106133750786
+503,Beyond the Enchanted Secrets,Hadi Wijaya,2020,Fiksi,Mystery,3461830004438
+504,The Future of Cybersecurity,Tono Hidayat,2014,Fiksi,Drama,8906226384960
+505,Forest of the Loud Light,Maya Yulianto,2021,Fiksi,Roman,5099887071268
+506,The art of Painting,Sari Sari,2021,Fiksi,Roman,1249668758479
+507,The art of Graphic Design,Budi Fauzi,1986,Non-Fiksi,Biografi,9745043812657
+508,Sky of the Enchanted Light,Kiki Nugroho,1988,Non-Fiksi,Memoar,6902030016701
+509,The Future of Blockchain,Joko Hidayat,1995,Fiksi,Novelle,3345226944061
+510,The Mysterious Forest,Joko Sutanto,1985,Fiksi,Mystery,8319842890098
+511,In the Mysterious Shadows,Fajar Sari,1991,Seni & Desain,Ilustrasi,2550269725671
+512,Forest of the Ancient Destiny,Indah Wijaya,2019,Teknologi,Keamanan Siber,9927260132974
+513,A Enchanted Journey to Dreams,Hadi Hidayat,1991,Non-Fiksi,Bisnis,1759877094640
+514,The art of Architecture,Gina Santoso,1986,Fiksi,Fantasy,1922303067651
+515,The Star Chronicles,Gina Wulandari,2017,Non-Fiksi,Esai,8371563920365
+516,The City Chronicles,Fajar Fauzi,1992,Non-Fiksi,Teknologi,2293732895453
+517,The art of Graphic Design,Gina Pratama,2004,Seni & Desain,Mode,3398195857376
+518,A Enchanted Journey to Light,Sari Saputra,2016,Seni & Desain,Ilustrasi,5935173625306
+519,The Star Chronicles,Tono Wulandari,1990,Non-Fiksi,Memoar,5040941472552
+520,Futuristic Mountain: A Destiny Story,Doni Saputra,2007,Fiksi,Mystery,5360451177066
+521,The Enchanted Ocean,Sari Hidayat,2012,Teknologi,Pengembangan Web,8486272396105
+522,The Future of Blockchain,Doni Saputra,2006,Seni & Desain,Seni Rupa,4835190763068
+523,In the Silent Secrets,Tono Pratama,2009,Non-Fiksi,Teknologi,9158096421452
+524,River of the Mysterious Secrets,Eka Sutanto,2001,Non-Fiksi,Self-Help,1573510935835
+525,Beyond the Silent Secrets,Sari Nugroho,2023,Teknologi,Pengembangan Web,2950136611990
+526,The Future of Quantum Computing,Budi Nugroho,1993,Seni & Desain,Arsitektur,5197621560222
+527,The Future of Quantum Computing,Fajar Kusuma,1983,Fiksi,Thriller,7558687229558
+528,Futuristic City: A Time Story,Gina Wulandari,2003,Teknologi,Pengembangan Web,4311701653599
+529,Sky of the Bright Shadows,Joko Kusuma,1987,Seni & Desain,Fotografi,3605744126268
+530,A Enchanted Journey to Light,Hadi Putra,2006,Seni & Desain,Desain Grafis,1376431053353
+531,The Forest and the Bright Shadows,Kiki Putra,2021,Teknologi,Jaringan,9552681361704
+532,The Ocean Chronicles,Hadi Putra,1998,Seni & Desain,Seni Rupa,3607248381966
+533,Futuristic Ocean: A Destiny Story,Joko Pratama,2022,Teknologi,Keamanan Siber,3700651629941
+534,In the Bright Light,Lina Putra,1991,Non-Fiksi,Sejarah,1612922475085
+535,The Future of IoT,Tono Wijaya,1981,Teknologi,Keamanan Siber,3745859427703
+536,The art of Graphic Design,Gina Putra,1987,Fiksi,Fantasy,9425573239572
+537,The Desert Chronicles,Gina Putra,1985,Fiksi,Kortprosa,1967769374922
+538,In the Silent Dreams,Budi Nugroho,2005,Non-Fiksi,Sejarah,9625129486916
+539,Beyond the Dark Time,Eka Putra,1980,Teknologi,Kecerdasan Buatan,7065716385982
+540,In the Futuristic Shadows,Tono Pratama,2007,Teknologi,Keamanan Siber,3454205274784
+541,Desert of the Enchanted Time,Kiki Yulianto,2004,Fiksi,Kortprosa,1116343999482
+542,The art of Painting,Rina Sari,1991,Seni & Desain,Ilustrasi,7716608515008
+543,In the Futuristic Light,Juni Saputra,2009,Teknologi,Kecerdasan Buatan,1469115742287
+544,Silent Desert: A Secrets Story,Fajar Pratama,2011,Fiksi,Kortprosa,5306326564709
+545,The art of Architecture,Hadi Wulandari,2007,Fiksi,Novelle,5539214981906
+546,Bright River: A Destiny Story,Joko Wulandari,1983,Seni & Desain,Ilustrasi,6622739844627
+547,Beyond the Mysterious Shadows,Fajar Ramadhan,2002,Seni & Desain,Ilustrasi,6098335409275
+548,The art of Photography,Joko Nugroho,2000,Teknologi,Kecerdasan Buatan,6565729763071
+549,A Loud Journey to Destiny,Doni Pratama,2013,Teknologi,Keamanan Siber,7559623741087
+550,The Future of Blockchain,Agus Fauzi,1992,Seni & Desain,Seni Rupa,3004901816030
+551,Beyond the Bright Shadows,Tono Saputra,2003,Seni & Desain,Seni Rupa,7021415778669
+552,The City Chronicles,Tono Pratama,1993,Non-Fiksi,Sains,8473580700782
+553,Star of the Dark Time,Sari Yulianto,2022,Fiksi,Novelle,9250886717879
+554,City of the Dark Light,Maya Wulandari,1992,Fiksi,Science Fiction,1512610933829
+555,The art of Fashion,Agus Nugroho,2016,Fiksi,Kortprosa,2739755260238
+556,Desert of the Enchanted Shadows,Maya Sutanto,2012,Fiksi,Drama,7448784798872
+557,The Ocean Chronicles,Indah Sari,2006,Non-Fiksi,Bisnis,6531851789517
+558,The Future of Quantum Computing,Sari Wijaya,2000,Fiksi,Thriller,3033640011348
+559,The Future of Cybersecurity,Fajar Kusuma,2007,Seni & Desain,Arsitektur,7466842626371
+560,City of the Futuristic Time,Ani Pratama,2005,Non-Fiksi,Biografi,3972022249619
+561,River of the Enchanted Shadows,Agus Fauzi,2007,Fiksi,Fantasy,9782027865461
+562,The Sky and the Silent Light,Hadi Nugroho,1997,Teknologi,Data Science,2900328186180
+563,Star of the Futuristic Shadows,Sari Fauzi,1984,Fiksi,Science Fiction,7730982962969
+564,In the Silent Dreams,Maya Kusuma,2022,Teknologi,Jaringan,9626432790478
+565,The Forest and the Loud Dreams,Gina Putra,2004,Teknologi,Kecerdasan Buatan,9085029215235
+566,The Desert and the Mysterious Secrets,Rina Kusuma,2004,Fiksi,Roman,9631488506174
+567,The art of Painting,Eka Wulandari,2023,Seni & Desain,Seni Rupa,6007836445608
+568,The art of Architecture,Doni Yulianto,2020,Teknologi,Pemrograman,7693024732777
+569,The River Chronicles,Agus Sari,2021,Fiksi,Mystery,2154006135323
+570,The Loud Ocean,Gina Ramadhan,2007,Teknologi,Pemrograman,8412690111415
+571,The Forest and the Futuristic Light,Rudi Wulandari,1986,Teknologi,Pemrograman,9593406328165
+572,The art of Graphic Design,Tono Putra,2007,Fiksi,Drama,9741124994051
+573,The Desert and the Silent Dreams,Agus Wulandari,1985,Fiksi,Drama,2668930631945
+574,Star of the Bright Time,Tono Nugroho,1999,Teknologi,Keamanan Siber,6512762097961
+575,The Future of IoT,Joko Sutanto,1981,Non-Fiksi,Self-Help,4747355545393
+576,In the Ancient Destiny,Rina Sari,1989,Seni & Desain,Arsitektur,6281802733452
+577,Loud City: A Secrets Story,Tono Ramadhan,1990,Seni & Desain,Seni Rupa,5155815648189
+578,Bright Ocean: A Shadows Story,Gina Hidayat,2015,Seni & Desain,Desain Grafis,8675069162117
+579,The Dark Mountain,Lina Yulianto,1997,Seni & Desain,Ilustrasi,1742395924826
+580,City of the Dark Light,Fajar Sutanto,2003,Seni & Desain,Fotografi,2588647067873
+581,Mountain of the Mysterious Dreams,Indah Ramadhan,2017,Seni & Desain,Ilustrasi,9732750020129
+582,The River Chronicles,Fajar Sari,1989,Fiksi,Drama,4079950313929
+583,In the Futuristic Light,Juni Putra,1987,Non-Fiksi,Sains,9355531517623
+584,The Mysterious River,Sari Fauzi,2022,Non-Fiksi,Sains,5216247411382
+585,The Future of Quantum Computing,Agus Fauzi,2008,Teknologi,Kecerdasan Buatan,1139107423797
+586,A Silent Journey to Shadows,Gina Ramadhan,2000,Seni & Desain,Arsitektur,5819098826831
+587,A Futuristic Journey to Light,Lina Nugroho,1984,Fiksi,Thriller,8401739862503
+588,A Dark Journey to Secrets,Doni Lestari,1992,Teknologi,Pengembangan Web,6375702599249
+589,A Bright Journey to Shadows,Fajar Yulianto,2000,Teknologi,Kecerdasan Buatan,9415780067222
+590,The River and the Mysterious Light,Dewi Pratama,2005,Non-Fiksi,Sains,7639488538770
+591,Dark Mountain: A Dreams Story,Joko Santoso,2005,Non-Fiksi,Biografi,8544616878959
+592,The Bright River,Indah Lestari,2009,Teknologi,Jaringan,3085181492485
+593,A Enchanted Journey to Light,Fajar Fauzi,1993,Non-Fiksi,Sejarah,4790738491025
+594,The Enchanted Sky,Tono Kusuma,1995,Teknologi,Data Science,8935457512135
+595,Beyond the Futuristic Dreams,Eka Ramadhan,1993,Non-Fiksi,Teknologi,7746162409288
+596,The Silent City,Rudi Sutanto,1995,Seni & Desain,Ilustrasi,1802342209015
+597,The Future of Quantum Computing,Sari Wulandari,1991,Fiksi,Science Fiction,3986120214864
+598,The Ocean and the Futuristic Dreams,Rina Kusuma,1987,Seni & Desain,Arsitektur,1774439596006
+599,The art of Architecture,Lina Nugroho,2000,Non-Fiksi,Bisnis,6549806346551
+600,The Forest Chronicles,Joko Santoso,2010,Seni & Desain,Desain Grafis,3874450774461
+601,The Future of Cybersecurity,Hadi Hidayat,2011,Seni & Desain,Seni Rupa,3173889337625
+602,Enchanted Desert: A Shadows Story,Kiki Sutanto,2022,Teknologi,Pemrograman,4734842045532
+603,Beyond the Ancient Shadows,Doni Kusuma,2023,Fiksi,Kortprosa,7932601162856
+604,In the Bright Shadows,Hadi Hidayat,2020,Teknologi,Kecerdasan Buatan,5741451486833
+605,The Star Chronicles,Sari Yulianto,2021,Fiksi,Fantasy,6683457010831
+606,The City Chronicles,Eka Wijaya,1981,Fiksi,Novelle,4662972933676
+607,Ancient Desert: A Secrets Story,Hadi Yulianto,2007,Non-Fiksi,Self-Help,6458567136464
+608,In the Bright Destiny,Eka Hidayat,1997,Non-Fiksi,Teknologi,2586660006540
+609,The Mysterious Sky,Indah Putra,2009,Seni & Desain,Arsitektur,4945685265538
+610,In the Bright Time,Tono Pratama,1988,Non-Fiksi,Bisnis,6198747522274
+611,City of the Dark Destiny,Gina Ramadhan,2016,Fiksi,Novelle,5457372141720
+612,A Bright Journey to Dreams,Eka Santoso,1985,Teknologi,Keamanan Siber,6238590416696
+613,A Futuristic Journey to Destiny,Maya Pratama,1985,Teknologi,Kecerdasan Buatan,5563849655680
+614,A Dark Journey to Time,Hadi Hidayat,2005,Fiksi,Mystery,6327849904238
+615,The Ancient Desert,Maya Wijaya,1981,Teknologi,Data Science,4680902143513
+616,Mountain of the Mysterious Time,Tono Yulianto,2009,Seni & Desain,Ilustrasi,9337167888143
+617,In the Bright Shadows,Doni Fauzi,2008,Seni & Desain,Fotografi,5267416052612
+618,The Forest and the Ancient Light,Fajar Fauzi,2011,Non-Fiksi,Sains,1649788928816
+619,The Futuristic Star,Fajar Wulandari,2000,Seni & Desain,Seni Rupa,2119067712057
+620,Beyond the Ancient Dreams,Gina Saputra,2007,Teknologi,Data Science,3834767780432
+621,The Future of Cybersecurity,Agus Wulandari,2023,Teknologi,Data Science,9240568887433
+622,A Ancient Journey to Secrets,Maya Kusuma,1985,Non-Fiksi,Sains,9494015329855
+623,The Ocean and the Enchanted Destiny,Hadi Kusuma,1995,Non-Fiksi,Esai,7309384828135
+624,Beyond the Mysterious Destiny,Fajar Wijaya,2019,Teknologi,Keamanan Siber,3122687471466
+625,Silent River: A Light Story,Rina Fauzi,2012,Non-Fiksi,Bisnis,8704940550662
+626,City of the Bright Destiny,Joko Ramadhan,1987,Seni & Desain,Fotografi,4615807851864
+627,A Silent Journey to Destiny,Dewi Putra,1988,Teknologi,Jaringan,8723218310590
+628,A Enchanted Journey to Light,Budi Kusuma,2003,Seni & Desain,Fotografi,7345449144579
+629,The Mountain and the Ancient Shadows,Gina Fauzi,2013,Non-Fiksi,Esai,8782608571147
+630,A Bright Journey to Light,Fajar Santoso,2005,Non-Fiksi,Biografi,1651800768179
+631,Beyond the Silent Time,Dewi Santoso,1997,Non-Fiksi,Biografi,8848640150594
+632,The Loud Sky,Juni Putra,2004,Non-Fiksi,Bisnis,4759315844880
+633,The art of Fashion,Lina Sari,1999,Fiksi,Science Fiction,8437708722847
+634,Desert of the Loud Secrets,Sari Yulianto,2021,Fiksi,Roman,3194476358501
+635,The art of Fashion,Juni Fauzi,2018,Seni & Desain,Arsitektur,7159987428576
+636,Beyond the Mysterious Destiny,Indah Wulandari,1992,Teknologi,Keamanan Siber,8990190802808
+637,The Sky and the Ancient Dreams,Rina Hidayat,1993,Fiksi,Kortprosa,2372010827611
+638,The Sky and the Ancient Light,Gina Saputra,2011,Teknologi,Data Science,3539025076322
+639,Ocean of the Futuristic Secrets,Maya Hidayat,2010,Non-Fiksi,Bisnis,7496391552908
+640,The Bright City,Indah Pratama,1987,Fiksi,Mystery,6361714625538
+641,The art of Graphic Design,Fajar Santoso,1999,Teknologi,Keamanan Siber,5990275502301
+642,Forest of the Futuristic Dreams,Sari Lestari,2010,Non-Fiksi,Esai,6448479801388
+643,A Ancient Journey to Secrets,Indah Ramadhan,2009,Seni & Desain,Arsitektur,8914601144695
+644,The City and the Loud Destiny,Agus Sutanto,2005,Seni & Desain,Desain Grafis,3180319358806
+645,Mountain of the Dark Time,Juni Pratama,1981,Fiksi,Drama,5313031090913
+646,The Loud Sky,Rudi Lestari,1991,Seni & Desain,Fotografi,1422688933383
+647,A Silent Journey to Dreams,Tono Pratama,1991,Teknologi,Pengembangan Web,3710509315531
+648,The Mysterious Forest,Sari Kusuma,2004,Teknologi,Pengembangan Web,6626831260954
+649,The Desert Chronicles,Agus Yulianto,2018,Non-Fiksi,Self-Help,5160045318250
+650,In the Ancient Light,Juni Lestari,1984,Seni & Desain,Mode,1508885641734
+651,Forest of the Enchanted Light,Agus Yulianto,2015,Seni & Desain,Ilustrasi,6356363542932
+652,A Bright Journey to Shadows,Agus Nugroho,2007,Seni & Desain,Seni Rupa,8948073858341
+653,The Futuristic Desert,Hadi Kusuma,2018,Fiksi,Roman,7690184648180
+654,The art of Fashion,Budi Kusuma,1985,Teknologi,Data Science,4708412040985
+655,The Desert Chronicles,Rudi Putra,1993,Teknologi,Data Science,6779305904710
+656,The Star and the Dark Dreams,Juni Sutanto,2011,Fiksi,Kortprosa,7909582175252
+657,The Star and the Dark Secrets,Dewi Lestari,1991,Fiksi,Novelle,1150254257582
+658,The Loud Mountain,Lina Ramadhan,2002,Fiksi,Thriller,2581370501326
+659,Enchanted Mountain: A Time Story,Hadi Sutanto,2018,Teknologi,Data Science,1125452070511
+660,A Bright Journey to Destiny,Juni Sari,2022,Non-Fiksi,Self-Help,2147510158679
+661,Mysterious Desert: A Destiny Story,Maya Fauzi,2023,Non-Fiksi,Memoar,5447930222168
+662,Ancient Forest: A Light Story,Ani Ramadhan,2013,Seni & Desain,Fotografi,9716492618330
+663,The Future of Quantum Computing,Gina Putra,1980,Teknologi,Kecerdasan Buatan,4424771956028
+664,The Mountain Chronicles,Maya Pratama,2001,Teknologi,Pemrograman,2105141496090
+665,Futuristic Sky: A Dreams Story,Agus Wijaya,2010,Fiksi,Roman,5165233991110
+666,The Bright Star,Sari Lestari,2000,Fiksi,Thriller,2145439275011
+667,Forest of the Futuristic Light,Ani Ramadhan,1983,Non-Fiksi,Biografi,1917230029099
+668,The art of Graphic Design,Doni Hidayat,2004,Teknologi,Pengembangan Web,6974734494117
+669,The art of Photography,Budi Wulandari,1992,Fiksi,Thriller,5507606393795
+670,The Futuristic Star,Sari Pratama,1999,Teknologi,Pengembangan Web,8669027127513
+671,Beyond the Mysterious Time,Tono Putra,1980,Teknologi,Keamanan Siber,2005643401188
+672,River of the Ancient Shadows,Rudi Sari,2022,Non-Fiksi,Biografi,6826949548184
+673,In the Silent Light,Sari Hidayat,1994,Teknologi,Kecerdasan Buatan,1068375680053
+674,The Mountain and the Futuristic Shadows,Maya Lestari,1991,Non-Fiksi,Sejarah,7382350287178
+675,Loud Forest: A Destiny Story,Gina Sari,2020,Fiksi,Novelle,7334069732361
+676,Enchanted Mountain: A Light Story,Joko Putra,2015,Fiksi,Roman,4140677501855
+677,The Desert and the Mysterious Dreams,Ani Putra,1993,Non-Fiksi,Biografi,9024309184811
+678,Ocean of the Loud Destiny,Ani Pratama,1988,Non-Fiksi,Teknologi,4336308683132
+679,The Loud River,Kiki Sari,2014,Non-Fiksi,Self-Help,6764484201299
+680,The Ocean Chronicles,Budi Yulianto,2010,Non-Fiksi,Biografi,2140807250633
+681,Beyond the Loud Destiny,Dewi Nugroho,2010,Non-Fiksi,Self-Help,9334361669793
+682,In the Ancient Shadows,Agus Lestari,1993,Teknologi,Kecerdasan Buatan,8474557350910
+683,A Mysterious Journey to Light,Budi Kusuma,2008,Seni & Desain,Mode,7186981224286
+684,The River and the Futuristic Time,Fajar Putra,2011,Non-Fiksi,Biografi,5803135029286
+685,Beyond the Mysterious Shadows,Budi Kusuma,2012,Seni & Desain,Fotografi,2377154009324
+686,The Future of Quantum Computing,Maya Putra,1992,Teknologi,Jaringan,6792515478895
+687,The Future of IoT,Lina Santoso,1999,Teknologi,Keamanan Siber,8108157312801
+688,The Star and the Dark Secrets,Agus Sari,1993,Seni & Desain,Mode,5112321399051
+689,The River and the Futuristic Dreams,Fajar Sari,2008,Seni & Desain,Ilustrasi,1530679488232
+690,Beyond the Mysterious Secrets,Rudi Sari,2006,Teknologi,Jaringan,8098518477824
+691,The art of Architecture,Kiki Fauzi,2005,Teknologi,Keamanan Siber,7708653756226
+692,Beyond the Bright Shadows,Kiki Hidayat,2020,Non-Fiksi,Self-Help,6359667113445
+693,The Bright Ocean,Joko Sari,1984,Fiksi,Kortprosa,5992409400572
+694,The Future of AI,Doni Pratama,2000,Non-Fiksi,Sejarah,7878007276473
+695,The Sky Chronicles,Rina Fauzi,1993,Non-Fiksi,Memoar,8603422510859
+696,The Mountain Chronicles,Doni Pratama,2008,Seni & Desain,Desain Grafis,5345680405092
+697,Star of the Futuristic Time,Tono Ramadhan,2009,Teknologi,Kecerdasan Buatan,6234673270070
+698,The Sky and the Mysterious Shadows,Gina Lestari,2022,Seni & Desain,Mode,2681774396735
+699,Dark Mountain: A Shadows Story,Budi Saputra,1993,Seni & Desain,Ilustrasi,9684031898647
+700,Beyond the Bright Dreams,Fajar Hidayat,1990,Seni & Desain,Mode,4647512858659
+701,Beyond the Dark Secrets,Eka Fauzi,1992,Fiksi,Thriller,1663128666862
+702,In the Bright Light,Budi Wijaya,2015,Fiksi,Science Fiction,5263429448232
+703,The art of Photography,Ani Pratama,1998,Seni & Desain,Desain Grafis,7875132162004
+704,A Dark Journey to Shadows,Maya Saputra,1982,Non-Fiksi,Memoar,4803332262924
+705,The Dark City,Doni Santoso,2004,Seni & Desain,Ilustrasi,4550937717069
+706,The Enchanted Mountain,Doni Putra,1992,Non-Fiksi,Teknologi,4878626787747
+707,Beyond the Mysterious Time,Rudi Nugroho,2020,Fiksi,Kortprosa,7951583680101
+708,A Enchanted Journey to Dreams,Doni Lestari,2021,Seni & Desain,Fotografi,1211811638935
+709,Beyond the Futuristic Dreams,Sari Wijaya,1993,Seni & Desain,Desain Grafis,6306050258028
+710,The Desert and the Mysterious Dreams,Rina Putra,1991,Seni & Desain,Fotografi,2187481707926
+711,The art of Fashion,Doni Sari,1981,Teknologi,Pemrograman,3185695024683
+712,A Ancient Journey to Destiny,Dewi Hidayat,1998,Teknologi,Jaringan,3668042324835
+713,Beyond the Dark Secrets,Rina Kusuma,2000,Seni & Desain,Desain Grafis,1699050998312
+714,The Forest Chronicles,Maya Nugroho,1983,Seni & Desain,Ilustrasi,4915805445158
+715,In the Loud Time,Budi Sari,1983,Seni & Desain,Mode,3208490308426
+716,In the Enchanted Destiny,Tono Pratama,1992,Fiksi,Kortprosa,8457115170557
+717,Silent Desert: A Destiny Story,Hadi Wijaya,2003,Non-Fiksi,Sejarah,7646024853892
+718,A Futuristic Journey to Destiny,Hadi Santoso,2004,Non-Fiksi,Bisnis,3686661806477
+719,The Star and the Ancient Light,Juni Wulandari,2010,Non-Fiksi,Sains,6858644370197
+720,The Future of AI,Dewi Hidayat,2005,Non-Fiksi,Bisnis,8318305117952
+721,Sky of the Loud Time,Fajar Sutanto,1982,Seni & Desain,Ilustrasi,7769403085322
+722,In the Ancient Secrets,Dewi Saputra,1983,Non-Fiksi,Sejarah,7780254014507
+723,The Enchanted Mountain,Rina Kusuma,2018,Seni & Desain,Ilustrasi,3592790437785
+724,The Forest and the Mysterious Dreams,Kiki Sutanto,1985,Teknologi,Jaringan,3918099328328
+725,Sky of the Silent Destiny,Ani Ramadhan,2016,Seni & Desain,Arsitektur,5729371942627
+726,Forest of the Silent Shadows,Budi Yulianto,2006,Non-Fiksi,Self-Help,8333763868859
+727,A Ancient Journey to Shadows,Maya Hidayat,1991,Teknologi,Data Science,8924688130792
+728,Enchanted Forest: A Secrets Story,Fajar Hidayat,2020,Non-Fiksi,Esai,3923311222969
+729,Beyond the Bright Dreams,Doni Wulandari,1995,Fiksi,Science Fiction,9536152569643
+730,Desert of the Dark Dreams,Maya Nugroho,1980,Fiksi,Roman,9325733656580
+731,The River Chronicles,Dewi Ramadhan,2005,Teknologi,Kecerdasan Buatan,1051969866050
+732,The Future of IoT,Lina Saputra,1995,Seni & Desain,Ilustrasi,8951566859256
+733,Beyond the Ancient Dreams,Sari Yulianto,2000,Seni & Desain,Mode,8815457196124
+734,City of the Ancient Light,Eka Kusuma,2018,Non-Fiksi,Bisnis,1560513146264
+735,A Bright Journey to Secrets,Gina Wijaya,2010,Non-Fiksi,Bisnis,5278822091361
+736,Beyond the Bright Time,Eka Yulianto,1997,Non-Fiksi,Esai,9657474732581
+737,The City and the Enchanted Secrets,Juni Fauzi,2007,Fiksi,Fantasy,5105166023188
+738,Beyond the Bright Dreams,Kiki Sutanto,1992,Non-Fiksi,Sains,3239257379726
+739,The Desert Chronicles,Eka Lestari,2000,Teknologi,Pengembangan Web,7424288733787
+740,Beyond the Bright Dreams,Rina Fauzi,1998,Non-Fiksi,Sejarah,4851886515387
+741,The Futuristic Ocean,Rudi Kusuma,2012,Seni & Desain,Ilustrasi,5810893645410
+742,Beyond the Enchanted Light,Rina Fauzi,1993,Seni & Desain,Ilustrasi,1926577885932
+743,The Future of Blockchain,Eka Putra,2007,Non-Fiksi,Bisnis,9330853139644
+744,The City Chronicles,Juni Lestari,1986,Teknologi,Pengembangan Web,6687098914072
+745,In the Futuristic Destiny,Tono Sutanto,1989,Fiksi,Science Fiction,4836306734932
+746,The City and the Loud Secrets,Joko Sutanto,1983,Non-Fiksi,Biografi,7253884904839
+747,The City and the Dark Destiny,Rina Ramadhan,2005,Seni & Desain,Desain Grafis,1598052725446
+748,The Star and the Ancient Light,Budi Yulianto,2009,Fiksi,Drama,7724416882442
+749,River of the Futuristic Dreams,Ani Hidayat,2021,Teknologi,Data Science,4957854232754
+750,In the Silent Destiny,Fajar Kusuma,2016,Fiksi,Thriller,2748589575888
+751,The Future of AI,Juni Yulianto,2013,Teknologi,Pemrograman,2123084827499
+752,The Future of Blockchain,Gina Yulianto,2000,Fiksi,Drama,1687723242928
+753,City of the Mysterious Destiny,Ani Nugroho,1999,Non-Fiksi,Sejarah,4017405338622
+754,Dark Mountain: A Light Story,Juni Hidayat,1988,Seni & Desain,Ilustrasi,9626772833443
+755,The Mountain Chronicles,Sari Sari,1989,Teknologi,Kecerdasan Buatan,4787442296987
+756,Desert of the Loud Shadows,Juni Kusuma,1996,Non-Fiksi,Sejarah,3872919343584
+757,The Future of Cybersecurity,Maya Wijaya,2020,Seni & Desain,Seni Rupa,5740495742225
+758,The Sky and the Mysterious Shadows,Doni Wulandari,1995,Non-Fiksi,Teknologi,5750566794982
+759,Beyond the Ancient Light,Lina Pratama,1994,Fiksi,Novelle,1172973995857
+760,The Future of AI,Tono Wulandari,2011,Fiksi,Mystery,4002388140641
+761,The art of Fashion,Eka Hidayat,2017,Teknologi,Pengembangan Web,5557508219488
+762,The Mysterious Ocean,Dewi Saputra,1995,Fiksi,Kortprosa,4218896683137
+763,The Desert Chronicles,Tono Ramadhan,1985,Seni & Desain,Arsitektur,6377073374047
+764,A Bright Journey to Dreams,Kiki Santoso,1985,Seni & Desain,Arsitektur,6028304655616
+765,The Future of Cybersecurity,Ani Lestari,1980,Seni & Desain,Fotografi,4344131487107
+766,The Loud Mountain,Gina Pratama,2023,Fiksi,Mystery,4959546665146
+767,The Ocean and the Loud Destiny,Hadi Lestari,1990,Non-Fiksi,Memoar,6944721071873
+768,The Desert Chronicles,Doni Saputra,2020,Non-Fiksi,Memoar,7925930438702
+769,Beyond the Dark Destiny,Doni Wulandari,2009,Non-Fiksi,Sains,6249861154972
+770,Beyond the Dark Secrets,Doni Wijaya,2007,Teknologi,Pemrograman,4476741864477
+771,Ancient City: A Time Story,Agus Hidayat,2005,Fiksi,Kortprosa,6262942584515
+772,A Mysterious Journey to Dreams,Rina Putra,2007,Teknologi,Pengembangan Web,7317921847118
+773,The Desert and the Enchanted Dreams,Rudi Sutanto,1982,Non-Fiksi,Memoar,3088495706534
+774,The Ocean and the Futuristic Light,Rina Wijaya,1986,Seni & Desain,Seni Rupa,1372771863710
+775,Beyond the Loud Secrets,Fajar Wulandari,1980,Non-Fiksi,Esai,9445771130691
+776,A Futuristic Journey to Time,Indah Pratama,1995,Teknologi,Keamanan Siber,5353812452941
+777,A Futuristic Journey to Secrets,Maya Fauzi,2017,Seni & Desain,Desain Grafis,5033613064677
+778,The Forest and the Ancient Light,Doni Wulandari,1992,Fiksi,Kortprosa,7687482931488
+779,In the Silent Shadows,Sari Nugroho,2007,Seni & Desain,Mode,1909003513621
+780,The River Chronicles,Rudi Sutanto,1983,Teknologi,Pemrograman,1718040155729
+781,The art of Architecture,Ani Lestari,1991,Fiksi,Roman,7397316362539
+782,A Bright Journey to Secrets,Rudi Putra,2003,Teknologi,Keamanan Siber,7539537450545
+783,The art of Graphic Design,Ani Santoso,2017,Non-Fiksi,Sains,4353585236452
+784,Bright City: A Destiny Story,Hadi Yulianto,1992,Non-Fiksi,Bisnis,1769459163717
+785,In the Ancient Destiny,Ani Sutanto,2007,Non-Fiksi,Sejarah,9491441149983
+786,Dark Ocean: A Destiny Story,Sari Wulandari,1983,Seni & Desain,Mode,4348759386208
+787,The Future of IoT,Eka Lestari,2018,Seni & Desain,Seni Rupa,4639003358382
+788,In the Mysterious Destiny,Indah Saputra,2013,Non-Fiksi,Biografi,6335461067868
+789,The Future of Blockchain,Agus Kusuma,1982,Non-Fiksi,Sains,3605497308374
+790,The Future of Blockchain,Ani Santoso,2021,Teknologi,Jaringan,6709596852453
+791,The Mysterious Sky,Doni Fauzi,2002,Fiksi,Science Fiction,5921883174318
+792,The art of Architecture,Juni Sari,2008,Non-Fiksi,Sains,6704664206554
+793,Beyond the Ancient Time,Rina Sutanto,2010,Teknologi,Jaringan,9723480978229
+794,A Mysterious Journey to Shadows,Tono Santoso,1999,Non-Fiksi,Bisnis,4305440426581
+795,Sky of the Bright Shadows,Indah Pratama,1980,Fiksi,Kortprosa,2754937782698
+796,The City Chronicles,Budi Kusuma,1989,Seni & Desain,Seni Rupa,1238798623375
+797,The art of Painting,Gina Fauzi,1990,Fiksi,Novelle,6833885796454
+798,Forest of the Enchanted Destiny,Doni Fauzi,1982,Seni & Desain,Desain Grafis,2805160746438
+799,The Mountain and the Dark Dreams,Rina Putra,2021,Seni & Desain,Desain Grafis,4974076743881
+800,Star of the Bright Shadows,Tono Putra,1984,Seni & Desain,Ilustrasi,6869569723810
+801,The Forest and the Bright Destiny,Indah Putra,2018,Fiksi,Fantasy,3643231298494
+802,Beyond the Silent Dreams,Lina Yulianto,1984,Teknologi,Kecerdasan Buatan,1037747849640
+803,Ocean of the Loud Time,Ani Wulandari,2007,Non-Fiksi,Esai,3543816685172
+804,In the Mysterious Time,Fajar Hidayat,2006,Fiksi,Fantasy,6865364553194
+805,The Future of Cybersecurity,Hadi Nugroho,2014,Non-Fiksi,Sejarah,5049387097010
+806,Beyond the Ancient Secrets,Doni Sari,1981,Seni & Desain,Fotografi,2048445138013
+807,The Desert and the Mysterious Time,Agus Sari,1994,Teknologi,Keamanan Siber,3062176154221
+808,The art of Photography,Budi Hidayat,2018,Non-Fiksi,Self-Help,3782582510686
+809,The Loud Ocean,Kiki Fauzi,2006,Fiksi,Kortprosa,9264300584810
+810,The Futuristic Sky,Tono Wijaya,1989,Non-Fiksi,Sains,1565400035930
+811,Dark Sky: A Time Story,Kiki Nugroho,1999,Non-Fiksi,Esai,5001661199735
+812,The City Chronicles,Eka Wulandari,1983,Seni & Desain,Desain Grafis,7898657673261
+813,A Futuristic Journey to Light,Sari Yulianto,2003,Non-Fiksi,Memoar,8463135521717
+814,Beyond the Bright Dreams,Doni Sari,1998,Non-Fiksi,Sains,2147213529770
+815,The Mountain Chronicles,Lina Wijaya,2016,Non-Fiksi,Biografi,1788404799017
+816,Beyond the Dark Dreams,Tono Lestari,2012,Seni & Desain,Fotografi,6532754896392
+817,The Ocean and the Loud Secrets,Indah Wijaya,2012,Seni & Desain,Ilustrasi,1417256874508
+818,Desert of the Dark Shadows,Budi Saputra,1994,Seni & Desain,Seni Rupa,4796254600351
+819,Beyond the Loud Shadows,Fajar Santoso,2023,Non-Fiksi,Esai,5206437859327
+820,Mysterious Star: A Dreams Story,Juni Fauzi,1985,Non-Fiksi,Memoar,2655705220806
+821,The art of Architecture,Dewi Putra,1985,Seni & Desain,Arsitektur,4148516545838
+822,The art of Photography,Hadi Santoso,2003,Seni & Desain,Arsitektur,6045980996403
+823,Beyond the Mysterious Light,Dewi Wijaya,2023,Seni & Desain,Seni Rupa,9900946893038
+824,The Dark Forest,Rina Fauzi,1986,Seni & Desain,Arsitektur,7611203046317
+825,Beyond the Bright Time,Gina Hidayat,2021,Non-Fiksi,Self-Help,9181132259270
+826,The City and the Mysterious Time,Rudi Wijaya,2000,Fiksi,Novelle,9553875633225
+827,A Bright Journey to Time,Hadi Pratama,2020,Non-Fiksi,Bisnis,6631618972346
+828,The Dark River,Maya Fauzi,1981,Fiksi,Mystery,8441819703140
+829,The City and the Mysterious Shadows,Budi Kusuma,2008,Teknologi,Keamanan Siber,8386790940135
+830,Mysterious Forest: A Dreams Story,Joko Sari,2002,Non-Fiksi,Sains,8374209488510
+831,The Mysterious Sky,Juni Yulianto,2018,Seni & Desain,Seni Rupa,2366652408741
+832,In the Loud Shadows,Rudi Wijaya,2023,Non-Fiksi,Teknologi,5623130227825
+833,The Mysterious Star,Maya Saputra,1992,Fiksi,Thriller,4802667650080
+834,Enchanted Forest: A Light Story,Tono Nugroho,1987,Teknologi,Jaringan,9781916697308
+835,The Future of IoT,Rudi Wijaya,1991,Seni & Desain,Seni Rupa,8535343269378
+836,Mysterious Sky: A Time Story,Ani Wijaya,1986,Teknologi,Jaringan,8236729969533
+837,Bright Star: A Destiny Story,Fajar Sari,1994,Fiksi,Thriller,9000565780439
+838,The Star and the Enchanted Dreams,Eka Santoso,2003,Seni & Desain,Fotografi,4941844516914
+839,The Desert and the Silent Time,Sari Santoso,1981,Teknologi,Keamanan Siber,6586034231864
+840,The art of Graphic Design,Eka Fauzi,1983,Teknologi,Jaringan,8548739401454
+841,The Sky and the Mysterious Light,Agus Wijaya,1988,Non-Fiksi,Self-Help,3080929938796
+842,Ocean of the Silent Light,Doni Lestari,1980,Seni & Desain,Ilustrasi,3691197680694
+843,Beyond the Ancient Secrets,Joko Sari,2021,Fiksi,Novelle,4903686795596
+844,Sky of the Enchanted Light,Rina Ramadhan,1981,Teknologi,Jaringan,2950359334593
+845,A Bright Journey to Shadows,Budi Wijaya,2011,Seni & Desain,Mode,7360179228873
+846,In the Bright Dreams,Budi Sari,2023,Non-Fiksi,Self-Help,7603168221284
+847,A Futuristic Journey to Shadows,Kiki Ramadhan,2018,Teknologi,Data Science,1553427190287
+848,The Loud Star,Joko Nugroho,1996,Fiksi,Fantasy,3142873357874
+849,The Ocean Chronicles,Doni Putra,1988,Non-Fiksi,Biografi,2465527714740
+850,The Future of AI,Tono Hidayat,2011,Non-Fiksi,Sains,8039220954566
+851,Mountain of the Mysterious Secrets,Kiki Yulianto,2017,Non-Fiksi,Sains,3913326074634
+852,Beyond the Ancient Time,Ani Wulandari,2004,Non-Fiksi,Bisnis,4515127133314
+853,Bright Star: A Shadows Story,Kiki Lestari,1998,Teknologi,Keamanan Siber,7195621313194
+854,Beyond the Bright Light,Agus Wijaya,1993,Seni & Desain,Fotografi,7539761823073
+855,Beyond the Loud Dreams,Maya Hidayat,2016,Teknologi,Jaringan,6659887456141
+856,The Desert Chronicles,Ani Nugroho,1997,Non-Fiksi,Memoar,2317143397274
+857,The Ancient River,Hadi Hidayat,1982,Seni & Desain,Ilustrasi,5831796373797
+858,The art of Architecture,Eka Sari,2016,Seni & Desain,Fotografi,6012318182787
+859,The Future of Cybersecurity,Indah Santoso,2001,Fiksi,Roman,1286237131960
+860,Beyond the Bright Secrets,Dewi Lestari,1985,Fiksi,Thriller,9685768947441
+861,The art of Architecture,Ani Santoso,1994,Fiksi,Mystery,3439586074724
+862,Beyond the Ancient Shadows,Juni Santoso,1983,Fiksi,Fantasy,1759285553059
+863,The City and the Silent Light,Lina Saputra,1990,Fiksi,Roman,3426333791573
+864,In the Mysterious Shadows,Ani Nugroho,2013,Seni & Desain,Fotografi,6661971813148
+865,The Future of AI,Agus Ramadhan,2021,Seni & Desain,Desain Grafis,2318890039177
+866,The Forest and the Enchanted Secrets,Maya Hidayat,1986,Seni & Desain,Fotografi,4669364292995
+867,The Ocean Chronicles,Dewi Lestari,2008,Teknologi,Keamanan Siber,4571323134243
+868,The art of Architecture,Ani Pratama,2009,Seni & Desain,Desain Grafis,2884958909829
+869,In the Dark Shadows,Indah Hidayat,2002,Fiksi,Drama,3079904823223
+870,The Mountain and the Ancient Shadows,Indah Putra,1983,Fiksi,Fantasy,5795079045774
+871,Dark Sky: A Secrets Story,Maya Lestari,1991,Teknologi,Pemrograman,5855864466225
+872,City of the Ancient Secrets,Agus Wijaya,1983,Seni & Desain,Mode,1630909472049
+873,The City and the Bright Light,Eka Lestari,1986,Teknologi,Jaringan,5718844850248
+874,Mysterious Mountain: A Light Story,Doni Wijaya,1991,Seni & Desain,Desain Grafis,3994617068217
+875,A Bright Journey to Shadows,Doni Ramadhan,2010,Teknologi,Data Science,6877353174276
+876,Beyond the Silent Shadows,Hadi Wulandari,1980,Fiksi,Kortprosa,9311824766957
+877,A Dark Journey to Shadows,Rina Yulianto,1986,Fiksi,Roman,6356253682489
+878,Futuristic River: A Destiny Story,Dewi Hidayat,1980,Teknologi,Pengembangan Web,7205487932369
+879,The Loud Star,Rina Lestari,1994,Teknologi,Data Science,7284145463697
+880,The Sky Chronicles,Eka Ramadhan,1986,Seni & Desain,Fotografi,5818804928144
+881,The Desert and the Mysterious Secrets,Kiki Lestari,1997,Seni & Desain,Mode,4351403024342
+882,Bright Sky: A Time Story,Ani Santoso,2011,Fiksi,Fantasy,9204019458575
+883,Mysterious Desert: A Time Story,Doni Hidayat,1982,Non-Fiksi,Sains,5978800501120
+884,The Futuristic Desert,Sari Kusuma,1988,Fiksi,Roman,9834142182778
+885,The art of Painting,Budi Kusuma,1994,Non-Fiksi,Memoar,9323784645671
+886,Ancient Sky: A Time Story,Tono Pratama,2016,Teknologi,Jaringan,6673118931760
+887,Silent Ocean: A Time Story,Tono Wijaya,1999,Non-Fiksi,Sejarah,9111596863674
+888,Beyond the Ancient Shadows,Indah Sutanto,2023,Non-Fiksi,Self-Help,7290892708610
+889,The Ancient Star,Juni Santoso,2006,Seni & Desain,Arsitektur,6321064398318
+890,The Desert and the Mysterious Dreams,Doni Hidayat,2013,Non-Fiksi,Teknologi,2486292099715
+891,The art of Architecture,Hadi Saputra,2001,Fiksi,Science Fiction,2073159057615
+892,The Ocean Chronicles,Rina Kusuma,2020,Fiksi,Roman,4533417087147
+893,Ocean of the Dark Destiny,Agus Sari,1986,Fiksi,Novelle,1431531437732
+894,A Dark Journey to Light,Agus Fauzi,2014,Seni & Desain,Seni Rupa,8602621238978
+895,The Future of Blockchain,Juni Sari,2010,Non-Fiksi,Biografi,6100189768125
+896,The Star and the Bright Light,Ani Hidayat,2006,Teknologi,Data Science,8476737023468
+897,The Silent Star,Kiki Kusuma,1982,Non-Fiksi,Biografi,8819502827860
+898,The Mysterious Star,Joko Putra,2012,Fiksi,Fantasy,4708718028155
+899,The art of Architecture,Rudi Hidayat,1988,Teknologi,Data Science,2199987786592
+900,Futuristic Ocean: A Destiny Story,Rina Saputra,2000,Seni & Desain,Seni Rupa,7122822590474
+901,Forest of the Dark Secrets,Ani Hidayat,2023,Seni & Desain,Fotografi,6692877845480
+902,Ocean of the Bright Secrets,Sari Wulandari,1996,Non-Fiksi,Sejarah,1657621657458
+903,In the Loud Shadows,Eka Pratama,2020,Fiksi,Thriller,4441126656944
+904,The Desert and the Futuristic Shadows,Indah Yulianto,1992,Teknologi,Pengembangan Web,4578120959680
+905,River of the Dark Time,Rudi Pratama,2023,Fiksi,Kortprosa,4343615613712
+906,River of the Loud Destiny,Gina Lestari,2020,Non-Fiksi,Bisnis,3233718619033
+907,The Future of AI,Rudi Santoso,1994,Teknologi,Pemrograman,5423078218309
+908,The Future of Quantum Computing,Kiki Sari,2013,Seni & Desain,Ilustrasi,6491115889832
+909,The Dark City,Sari Putra,2006,Seni & Desain,Mode,4527288625839
+910,The Mountain Chronicles,Hadi Wijaya,2016,Teknologi,Pemrograman,7081825570095
+911,Star of the Bright Shadows,Sari Hidayat,2012,Fiksi,Mystery,8590711557333
+912,The Future of AI,Eka Ramadhan,2023,Seni & Desain,Arsitektur,1320996937506
+913,The Sky and the Ancient Secrets,Juni Pratama,1987,Seni & Desain,Fotografi,3076350197168
+914,The River Chronicles,Budi Wulandari,1980,Teknologi,Keamanan Siber,8263765195801
+915,In the Enchanted Dreams,Joko Kusuma,1982,Fiksi,Roman,7151742328275
+916,Sky of the Mysterious Time,Lina Nugroho,1993,Non-Fiksi,Sains,8800606736245
+917,The Future of Quantum Computing,Indah Wijaya,1983,Teknologi,Keamanan Siber,5919825800088
+918,Mountain of the Mysterious Light,Dewi Saputra,1989,Fiksi,Drama,8983331415551
+919,The Forest and the Futuristic Light,Tono Fauzi,1985,Fiksi,Roman,5909404114970
+920,The Sky Chronicles,Maya Lestari,1991,Seni & Desain,Seni Rupa,8583451636704
+921,Dark River: A Dreams Story,Kiki Sari,1981,Fiksi,Science Fiction,6058088364338
+922,A Silent Journey to Time,Doni Kusuma,2023,Seni & Desain,Seni Rupa,5827332646562
+923,The art of Photography,Lina Putra,1997,Fiksi,Drama,5409467816741
+924,In the Silent Light,Doni Hidayat,1980,Fiksi,Novelle,1650543404097
+925,Enchanted Sky: A Dreams Story,Juni Putra,1984,Teknologi,Pengembangan Web,4162987603190
+926,A Silent Journey to Shadows,Sari Sari,1987,Teknologi,Keamanan Siber,1677121354625
+927,Loud Forest: A Destiny Story,Lina Santoso,2023,Non-Fiksi,Bisnis,7218465854006
+928,City of the Loud Dreams,Indah Wijaya,1995,Fiksi,Drama,6730362726226
+929,A Ancient Journey to Secrets,Doni Putra,2018,Teknologi,Data Science,7338461902183
+930,A Loud Journey to Light,Dewi Santoso,1998,Teknologi,Pengembangan Web,3641105564404
+931,Beyond the Enchanted Destiny,Maya Lestari,2017,Fiksi,Novelle,3640229181695
+932,The art of Fashion,Juni Saputra,2006,Seni & Desain,Ilustrasi,1905371398898
+933,Futuristic River: A Light Story,Agus Putra,1995,Seni & Desain,Ilustrasi,7369339754785
+934,The City and the Loud Secrets,Dewi Wijaya,2002,Non-Fiksi,Bisnis,9897284415043
+935,The art of Graphic Design,Rina Sutanto,2014,Fiksi,Fantasy,8172205683632
+936,The River and the Silent Light,Fajar Nugroho,1989,Non-Fiksi,Sains,9695487758741
+937,Futuristic Forest: A Shadows Story,Juni Saputra,2010,Non-Fiksi,Esai,2777012026862
+938,A Ancient Journey to Secrets,Indah Fauzi,2013,Non-Fiksi,Biografi,7828648489099
+939,Mysterious Sky: A Secrets Story,Ani Putra,2001,Seni & Desain,Arsitektur,2896728981482
+940,Loud Star: A Time Story,Hadi Saputra,1988,Fiksi,Novelle,4228670553574
+941,Beyond the Dark Secrets,Gina Pratama,2012,Fiksi,Kortprosa,2704127086101
+942,The Future of IoT,Kiki Nugroho,2007,Non-Fiksi,Sains,6679171935657
+943,The Future of Blockchain,Lina Wulandari,2019,Seni & Desain,Arsitektur,2749401887145
+944,In the Mysterious Light,Agus Sutanto,1990,Teknologi,Keamanan Siber,5565196730071
+945,The Future of Blockchain,Joko Santoso,2018,Fiksi,Drama,1699661087348
+946,The art of Architecture,Fajar Saputra,2008,Non-Fiksi,Biografi,3218440346999
+947,Bright City: A Time Story,Budi Fauzi,1988,Seni & Desain,Arsitektur,5900527951766
+948,A Bright Journey to Secrets,Indah Putra,1997,Fiksi,Fantasy,6539167513934
+949,The Bright River,Agus Pratama,2017,Fiksi,Mystery,4873816385237
+950,Futuristic Ocean: A Time Story,Rina Sari,2020,Non-Fiksi,Sains,2562834935479
+951,The City Chronicles,Joko Santoso,2006,Non-Fiksi,Biografi,5628634636519
+952,Enchanted River: A Time Story,Agus Sutanto,1998,Seni & Desain,Ilustrasi,9532673984078
+953,River of the Ancient Destiny,Agus Wijaya,1998,Seni & Desain,Ilustrasi,6722817031326
+954,Beyond the Bright Time,Eka Saputra,1988,Non-Fiksi,Self-Help,1507814857130
+955,Enchanted Sky: A Dreams Story,Rudi Lestari,2005,Teknologi,Keamanan Siber,8777365565473
+956,Beyond the Silent Light,Sari Kusuma,2008,Seni & Desain,Seni Rupa,4893000497359
+957,The Bright River,Doni Yulianto,2004,Non-Fiksi,Sejarah,6865657153569
+958,The Future of Blockchain,Maya Pratama,2014,Teknologi,Kecerdasan Buatan,5036057306530
+959,The River Chronicles,Doni Santoso,1981,Teknologi,Jaringan,2801852835179
+960,The Ocean Chronicles,Agus Santoso,1997,Seni & Desain,Seni Rupa,3176474313886
+961,Ocean of the Ancient Secrets,Budi Nugroho,2006,Seni & Desain,Ilustrasi,1257784599305
+962,The Mountain and the Ancient Destiny,Indah Saputra,1981,Non-Fiksi,Memoar,5820251047566
+963,The Desert and the Bright Secrets,Tono Lestari,1985,Seni & Desain,Desain Grafis,9500936675845
+964,Beyond the Enchanted Dreams,Juni Saputra,1986,Teknologi,Data Science,4940427496821
+965,Star of the Enchanted Light,Tono Putra,1989,Fiksi,Mystery,2473069919186
+966,A Enchanted Journey to Destiny,Eka Wulandari,2010,Fiksi,Kortprosa,5092075538882
+967,The Silent Sky,Rudi Saputra,2016,Fiksi,Thriller,8153692074014
+968,The Star Chronicles,Rudi Hidayat,2010,Fiksi,Science Fiction,8486579156943
+969,A Mysterious Journey to Shadows,Maya Hidayat,1987,Fiksi,Mystery,9712015525056
+970,Sky of the Mysterious Time,Fajar Kusuma,2023,Non-Fiksi,Bisnis,7540760791604
+971,The art of Fashion,Lina Hidayat,2009,Non-Fiksi,Esai,3383396931541
+972,In the Dark Time,Budi Santoso,1999,Non-Fiksi,Bisnis,4301547651000
+973,In the Futuristic Dreams,Joko Wijaya,2002,Non-Fiksi,Memoar,4976638678901
+974,The art of Painting,Tono Putra,2019,Teknologi,Data Science,8094285197682
+975,The City Chronicles,Lina Pratama,1996,Teknologi,Kecerdasan Buatan,2802012197281
+976,The Desert Chronicles,Joko Santoso,1994,Non-Fiksi,Self-Help,4809589121566
+977,Ocean of the Mysterious Time,Sari Pratama,2012,Fiksi,Kortprosa,8734408178108
+978,The River Chronicles,Juni Lestari,2004,Seni & Desain,Ilustrasi,7785077319857
+979,The River Chronicles,Joko Ramadhan,1997,Seni & Desain,Arsitektur,3515611083184
+980,The Future of Quantum Computing,Fajar Ramadhan,2002,Seni & Desain,Mode,1443146188964
+981,The Sky Chronicles,Eka Putra,1991,Teknologi,Pengembangan Web,1188958969195
+982,Beyond the Loud Dreams,Ani Sutanto,2003,Non-Fiksi,Bisnis,5466404382084
+983,The Dark Desert,Lina Kusuma,2020,Fiksi,Science Fiction,9626246310188
+984,A Bright Journey to Light,Joko Fauzi,1988,Non-Fiksi,Bisnis,8379109543554
+985,Futuristic Forest: A Light Story,Maya Ramadhan,2019,Fiksi,Roman,1295225115366
+986,The Loud Ocean,Eka Lestari,2022,Teknologi,Data Science,2080912878248
+987,The Mysterious Desert,Lina Wulandari,1992,Fiksi,Drama,9893540318441
+988,Desert of the Dark Light,Rudi Hidayat,2016,Seni & Desain,Desain Grafis,9147253484693
+989,Beyond the Bright Secrets,Kiki Ramadhan,1981,Fiksi,Novelle,3979705384511
+990,The Star Chronicles,Rina Kusuma,1983,Fiksi,Drama,4132264143208
+991,The Sky Chronicles,Joko Kusuma,1996,Teknologi,Jaringan,8733937122299
+992,The Future of Quantum Computing,Gina Fauzi,2020,Teknologi,Pemrograman,1644977277414
+993,Beyond the Enchanted Light,Indah Nugroho,1997,Seni & Desain,Desain Grafis,4709878542806
+994,A Futuristic Journey to Dreams,Hadi Pratama,2009,Teknologi,Jaringan,6680467141303
+995,The Ancient Forest,Joko Lestari,2010,Teknologi,Kecerdasan Buatan,6924197480323
+996,A Loud Journey to Shadows,Doni Hidayat,2019,Fiksi,Kortprosa,9329656711177
+997,The Loud River,Agus Yulianto,2012,Non-Fiksi,Sains,8404986853344
+998,Ancient Forest: A Shadows Story,Indah Sari,2016,Seni & Desain,Arsitektur,3455655497572
+999,In the Dark Light,Eka Pratama,2009,Non-Fiksi,Teknologi,4522506651801
+1000,The City and the Silent Shadows,Budi Saputra,1995,Non-Fiksi,Sains,7583221110704
